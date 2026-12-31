@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 44" width="1200" height="44" role="img" aria-label="GET IN TOUCH">
+<title>GET IN TOUCH</title>
+
+
+    <line x1="28" y1="22" x2="286" y2="22" stroke="#d6d9e6" stroke-width="1"/>
+    <line x1="914" y1="22" x2="1172" y2="22" stroke="#d6d9e6" stroke-width="1"/>
+    <g stroke="#9095a6" stroke-width="1.3" stroke-linecap="square"><line x1="9.2" y1="22" x2="18.8" y2="22"/><line x1="14" y1="17.2" x2="14" y2="26.8"/></g><g stroke="#9095a6" stroke-width="1.3" stroke-linecap="square"><line x1="295.2" y1="22" x2="304.8" y2="22"/><line x1="300" y1="17.2" x2="300" y2="26.8"/></g><g stroke="#9095a6" stroke-width="1.3" stroke-linecap="square"><line x1="895.2" y1="22" x2="904.8" y2="22"/><line x1="900" y1="17.2" x2="900" y2="26.8"/></g><g stroke="#9095a6" stroke-width="1.3" stroke-linecap="square"><line x1="1181.2" y1="22" x2="1190.8" y2="22"/><line x1="1186" y1="17.2" x2="1186" y2="26.8"/></g>
+    <text x="600" y="26" text-anchor="middle" font-family="'IBM Plex Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="11" font-weight="500" fill="#646878" letter-spacing="2.2">GET IN TOUCH</text>
+    
+</svg>

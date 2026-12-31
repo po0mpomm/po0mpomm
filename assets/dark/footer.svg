@@ -1,32 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 122" width="1200" height="122" role="img" aria-label="Footer — Anvaya Arsha">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 62" width="1200" height="62" role="img" aria-label="Footer — Anvaya Arsha">
 <title>Footer — Anvaya Arsha</title>
-<defs>
 
-    <linearGradient id="fBg" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#080c14"/>
-      <stop offset="50%" stop-color="#0f1629"/>
-      <stop offset="100%" stop-color="#080c14"/>
-    </linearGradient>
-    <linearGradient id="waveG" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.1"/>
-      <stop offset="30%" stop-color="#22d3ee"/>
-      <stop offset="62%" stop-color="#a78bfa"/>
-      <stop offset="85%" stop-color="#34d399"/>
-      <stop offset="100%" stop-color="#34d399" stop-opacity="0.1"/>
-    </linearGradient>
-    <filter id="fGlow" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="3" result="b"/>
-      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-    
-</defs>
-<style>@keyframes wflow { to { stroke-dashoffset: -40; } } .wf { animation: wflow 3.4s linear infinite; }</style>
 
-    <rect x="2" y="2" width="1196" height="118" rx="18" fill="url(#fBg)" stroke="#2d3f66" stroke-width="1.2"/>
-    <path id="wPath" d="M 30 30 Q 300 6, 600 30 T 1170 30" fill="none" stroke="url(#waveG)" stroke-width="2" stroke-linecap="round"/>
-    <path d="M 30 36 Q 300 60, 600 36 T 1170 36" fill="none" stroke="url(#waveG)" stroke-width="1.1" stroke-dasharray="6 14" opacity="0.45" class="wf"/>
-    <circle r="4" fill="#22d3ee" filter="url(#fGlow)"><animateMotion dur="5.6s" repeatCount="indefinite"><mpath href="#wPath"/></animateMotion></circle>
-    <text x="600" y="68" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="700" fill="#f8fafc">Thanks for visiting — <tspan fill="#22d3ee">star a repo</tspan> that sparked an idea &amp; let's connect.</text>
-    <text x="600" y="93" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#64748b" letter-spacing="1.2">ANVAYA ARSHA  ·  XCROTEK IT SOLUTIONS B.V.  ·  VIT '26  ·  BANGALORE, INDIA</text>
+    <line x1="4" y1="8" x2="1196" y2="8" stroke="#252a36" stroke-width="1"/>
+    <text x="4" y="42" font-family="'IBM Plex Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="11" fill="#8e93a4" letter-spacing="1.2">© 2026 ANVAYA ARSHA</text>
+    <text x="600" y="42" text-anchor="middle" font-family="'IBM Plex Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="11" fill="#8e93a4" letter-spacing="1.2">BANGALORE, INDIA  ·  VIT '26</text>
+    <text x="1196" y="42" text-anchor="end" font-family="'IBM Plex Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="11" font-weight="500" fill="#f0f1fa" letter-spacing="1.2">BACK TO TOP  ↑</text>
     
 </svg>
