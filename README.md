@@ -47,10 +47,6 @@
 </div>
 
 <div align="center">
-  <img alt="Precision brushed titanium optical aperture macro" src="./assets/img/plate-about.webp" width="100%" />
-</div>
-
-<div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/about-spec.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/light/about-spec.svg" />
@@ -71,10 +67,6 @@
     <source media="(prefers-color-scheme: light)" srcset="./assets/light/sec-stack.svg" />
     <img alt="02 Architecture & Tech Stack" src="./assets/dark/sec-stack.svg" width="100%" />
   </picture>
-</div>
-
-<div align="center">
-  <img alt="Dark graphite ceramic hardware board with brushed aluminum heatsink fins and optical glass blocks" src="./assets/img/plate-stack.webp" width="100%" />
 </div>
 
 <div align="center">
@@ -140,10 +132,6 @@
     <source media="(prefers-color-scheme: light)" srcset="./assets/light/sec-exp.svg" />
     <img alt="03 Experience" src="./assets/dark/sec-exp.svg" width="100%" />
   </picture>
-</div>
-
-<div align="center">
-  <img alt="Four precision-milled dark anodized titanium server blades representing four career roles" src="./assets/img/plate-exp.webp" width="100%" />
 </div>
 
 <div align="center">
