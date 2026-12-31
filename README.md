@@ -37,12 +37,11 @@
 <br/>
 
 <p align="center">
-  <a href="mailto:anvayaarsha2003@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/pill-talk.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/light/pill-talk.svg" /><img alt="Let's talk" src="./assets/dark/pill-talk.svg" width="15.8%" /></picture></a>
-  <a href="https://portfolio-one-sigma-usqf944nac.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/pill-portfolio.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/light/pill-portfolio.svg" /><img alt="Portfolio" src="./assets/dark/pill-portfolio.svg" width="15.8%" /></picture></a>
-  <a href="https://www.linkedin.com/in/anvaya-arsha/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/pill-linkedin.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/light/pill-linkedin.svg" /><img alt="LinkedIn" src="./assets/dark/pill-linkedin.svg" width="15.8%" /></picture></a>
-  <a href="https://www.behance.net/anvayaarsha1"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/pill-behance.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/light/pill-behance.svg" /><img alt="Behance" src="./assets/dark/pill-behance.svg" width="15.8%" /></picture></a>
-  <a href="https://neetcode.io/practice?subpage=practice"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/pill-neetcode.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/light/pill-neetcode.svg" /><img alt="NeetCode" src="./assets/dark/pill-neetcode.svg" width="15.8%" /></picture></a>
-  <a href="https://github.com/po0mpomm/RESUME"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/pill-resume.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/light/pill-resume.svg" /><img alt="Resume" src="./assets/dark/pill-resume.svg" width="15.8%" /></picture></a>
+  <a href="mailto:anvayaarsha2003@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/pill-talk.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/light/pill-talk.svg" /><img alt="Let's talk" src="./assets/dark/pill-talk.svg" width="19.0%" /></picture></a>
+  <a href="https://portfolio-one-sigma-usqf944nac.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/pill-portfolio.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/light/pill-portfolio.svg" /><img alt="Portfolio" src="./assets/dark/pill-portfolio.svg" width="19.0%" /></picture></a>
+  <a href="https://www.linkedin.com/in/anvaya-arsha/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/pill-linkedin.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/light/pill-linkedin.svg" /><img alt="LinkedIn" src="./assets/dark/pill-linkedin.svg" width="19.0%" /></picture></a>
+  <a href="https://www.behance.net/anvayaarsha1"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/pill-behance.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/light/pill-behance.svg" /><img alt="Behance" src="./assets/dark/pill-behance.svg" width="19.0%" /></picture></a>
+  <a href="https://github.com/po0mpomm/RESUME"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/pill-resume.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/light/pill-resume.svg" /><img alt="Resume" src="./assets/dark/pill-resume.svg" width="19.0%" /></picture></a>
 </p>
 
 <br/><br/>
@@ -233,7 +232,6 @@
     <a href="https://www.linkedin.com/in/anvaya-arsha/">LinkedIn</a> &nbsp;&nbsp;·&nbsp;&nbsp;
     <a href="https://www.behance.net/anvayaarsha1">Behance</a> &nbsp;&nbsp;·&nbsp;&nbsp;
     <a href="https://portfolio-one-sigma-usqf944nac.vercel.app/">Portfolio</a> &nbsp;&nbsp;·&nbsp;&nbsp;
-    <a href="https://neetcode.io/practice?subpage=practice">NeetCode</a> &nbsp;&nbsp;·&nbsp;&nbsp;
     <a href="https://github.com/po0mpomm/RESUME">Resume</a>
   </sub>
 </p>
