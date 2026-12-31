@@ -119,7 +119,7 @@
 
 <br/><br/>
 
-<!-- CAPABILITIES — calm open editorial 4-column Swiss typography -->
+<!-- CAPABILITIES — calm open editorial Swiss grid (AI/ML, LLMs, Agentic AI, Full-Stack, UI/UX & Product) -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/skills-header.svg" />
@@ -135,7 +135,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/cap-grid.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/light/cap-grid.svg" />
-      <img alt="Capabilities — AI/ML &amp; Data (PyTorch, TensorFlow, Transformers, Generative AI, RAG, NLP, Deep Learning, Supervised Learning, Feature Engineering, Scikit-learn, Pandas, NumPy); LLMs &amp; Retrieval (LangChain, Vector DB, FAISS, DuckDB, BM25 + RRF, Cohere Rerank v3.0, all-MiniLM-L6-v2, LLaMA 3.1, Groq, Gemini API, LegalBERT, Prompt Eng., Evals); Agentic AI (LangGraph, Agno, MCP, Claude Code, n8n, Tool Calling, Skills, Multi-Agent, HITL, Brevo API, HubSpot, Postgres Queues); Full-Stack &amp; Cloud (Python, TypeScript, JS, React, Next.js, SQL, FastAPI, Django, Node, React Native, Three.js, GSAP, Figma, PostgreSQL, Supabase, MongoDB, Prisma, Docker, K8s, AWS, Streamlit, Git, Postman)" src="./assets/dark/cap-grid.svg" width="100%" />
+      <img alt="Capabilities — AI/ML &amp; Data (PyTorch, TensorFlow, Transformers, Generative AI, RAG, NLP, Deep Learning, Supervised Learning, Feature Engineering, Data Analysis, Scikit-learn, Pandas, NumPy); LLMs &amp; Retrieval (LangChain, FAISS, DuckDB, Vector DB, BM25 + RRF Fusion, Cohere Rerank v3.0, all-MiniLM-L6-v2, LLaMA 3.1, Groq, Gemini API, LegalBERT, Prompt Eng., Evals); Agentic AI (LangGraph, Agno, MCP, Claude Code, n8n Automation, Tool Calling, Skills, Multi-Agent, HITL Workflows, Brevo API, HubSpot, Postgres Queues); Full-Stack &amp; Cloud (Python, TypeScript, JS, React.js, Next.js, HTML, CSS, React Native, WatermelonDB, Three.js, GSAP, Streamlit, FastAPI, Django, Node.js, PostgreSQL, Supabase, SQL, MongoDB, Prisma, Docker, K8s, AWS, Git, Postman); UI/UX &amp; Product (Figma: Auto Layout, Components, Prototyping, Team Libraries; Adobe XD, Illustrator, Photoshop, Canva, Wireframing, Typography, Visual &amp; Interaction Design, User Research, Usability Testing, Product Research, UX Strategy, A/B Testing, Branding, Benchmarking, Documentation, SQL, Excel, GA, Jira)" src="./assets/dark/cap-grid.svg" width="100%" />
     </picture>
   </a>
 </div>
