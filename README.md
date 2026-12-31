@@ -20,7 +20,7 @@
 
 <div align="center">
   <a href="https://portfolio-one-sigma-usqf944nac.vercel.app/">
-    <img alt="Sculptural 3D stage — obsidian, porcelain off-white, and electric cobalt blue glass" src="./assets/img/hero-stage.webp" width="100%" />
+    <img alt="Sculptural 3D tech stack stage — React, Python, Next.js, Docker, LangChain, TypeScript, FastAPI, PyTorch, Three.js, Supabase, Git & Node.js" src="./assets/img/hero-stage.webp" width="100%" />
   </a>
 </div>
 
