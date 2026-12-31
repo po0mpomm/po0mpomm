@@ -20,7 +20,7 @@
 
 <div align="center">
   <a href="https://portfolio-one-sigma-usqf944nac.vercel.app/">
-    <img alt="Official-color 3D tech stack stage — Claude, Docker, OpenAI, LangChain, Hugging Face, Gemini, Figma, Python, React, n8n, Kubernetes, PyTorch, TypeScript, FastAPI, Next.js, Supabase &amp; Node.js" src="./assets/img/hero-stage.webp" width="100%" />
+    <img alt="Official-color 3D tech stack stage — Claude, OpenAI, Gemini, Hugging Face, LangChain, Cohere, Figma, Python, React, LangGraph, n8n, Kubernetes, PyTorch, NumPy, FastAPI, PostgreSQL, Docker &amp; AWS" src="./assets/img/hero-stage-v2.webp" width="100%" />
   </a>
 </div>
 
