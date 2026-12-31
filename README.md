@@ -57,75 +57,7 @@
 
 <br/><br/>
 
-<!-- FEATURED WORK — 2-column Lusion editorial checkerboard -->
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/works-header.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/light/works-header.svg" />
-    <img alt="Featured Work" src="./assets/dark/works-header.svg" width="100%" />
-  </picture>
-</div>
-
-<br/>
-
-<p align="center">
-  <a href="https://github.com/po0mpomm/Lodestar-multi-agent-AI-system"><img alt="Lodestar" src="./assets/img/work-lodestar.webp" width="49%" /></a>
-  <a href="https://lilens.vercel.app"><img alt="LILENS" src="./assets/img/work-lilens.webp" width="49%" /></a>
-</p>
-<p align="center">
-  <a href="https://github.com/po0mpomm/Lodestar-multi-agent-AI-system"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/cap-lodestar.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/light/cap-lodestar.svg" /><img alt="Lodestar — Multi-Agent AI" src="./assets/dark/cap-lodestar.svg" width="49%" /></picture></a>
-  <a href="https://lilens.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/cap-lilens.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/light/cap-lilens.svg" /><img alt="LILENS — 3D Spatial Telemetry" src="./assets/dark/cap-lilens.svg" width="49%" /></picture></a>
-</p>
-
-<br/>
-
-<p align="center">
-  <a href="https://github.com/po0mpomm/Dukaan-Growth-Worker"><img alt="Dukaan Growth Worker" src="./assets/img/work-dukaan.webp" width="49%" /></a>
-  <a href="https://baby-bloom-seven.vercel.app"><img alt="BabyBloom AI" src="./assets/img/work-babybloom.webp" width="49%" /></a>
-</p>
-<p align="center">
-  <a href="https://github.com/po0mpomm/Dukaan-Growth-Worker"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/cap-dukaan.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/light/cap-dukaan.svg" /><img alt="Dukaan Growth Worker" src="./assets/dark/cap-dukaan.svg" width="49%" /></picture></a>
-  <a href="https://baby-bloom-seven.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/cap-babybloom.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/light/cap-babybloom.svg" /><img alt="BabyBloom AI" src="./assets/dark/cap-babybloom.svg" width="49%" /></picture></a>
-</p>
-
-<br/>
-
-<p align="center">
-  <a href="https://github.com/po0mpomm/AI_Sales_Team_Claude"><img alt="AI Sales Team" src="./assets/img/work-sales.webp" width="49%" /></a>
-  <a href="https://github.com/po0mpomm/AI-Voice-Agent"><img alt="Anvaya Voice Assistant" src="./assets/img/work-voice.webp" width="49%" /></a>
-</p>
-<p align="center">
-  <a href="https://github.com/po0mpomm/AI_Sales_Team_Claude"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/cap-sales.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/light/cap-sales.svg" /><img alt="AI Sales Team" src="./assets/dark/cap-sales.svg" width="49%" /></picture></a>
-  <a href="https://github.com/po0mpomm/AI-Voice-Agent"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/cap-voice.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/light/cap-voice.svg" /><img alt="Anvaya Voice Assistant" src="./assets/dark/cap-voice.svg" width="49%" /></picture></a>
-</p>
-
-<br/>
-
-<details>
-<summary>More selected builds &amp; archive (13 repositories)</summary>
-<br/>
-
-| Project | Summary | Stack |
-| :--- | :--- | :--- |
-| [**Dwello AI**](https://github.com/po0mpomm/Real-estate-n8n-Agent) | Real estate AI agent automating discovery across 500+ listings via n8n (~60% less manual research) + Bengaluru house-price ML model | `n8n` · `Python` · `ML APIs` |
-| **Automated Blog Generation** | Stateful LangGraph multi-agent pipeline (planner, researcher, writer) for end-to-end editorial drafting | `LangGraph` · `Python` |
-| [**LeadPilot**](https://github.com/po0mpomm/LeadPilot) | Event-driven lead ingestion, LLM ICP scoring &amp; personalized outreach across Apollo, HubSpot, Brevo &amp; Supabase | `Python` · `Next.js` · `Docker` |
-| [**Legal AI Assistant**](https://github.com/po0mpomm/Legal-AI-Assistant) | OCR contract parsing, LegalBERT clause classification, Critical–Low risk detection &amp; Gemini RAG Q&amp;A | `TypeScript` · `FAISS` · `Gemini` |
-| [**BabyBloom RAG Engine**](https://github.com/po0mpomm/BabyBloom-Assistant) | `all-MiniLM-L6-v2` top-15 FAISS retrieval → Cohere `rerank-english-v3.0` → Groq LLaMA 3.1 with `create_history_aware_retriever` | `LangChain` · `FAISS` · `Groq` |
-| [**Disease Outbreak Predictor**](https://github.com/po0mpomm/Disease-Prediction-model) | Random Forest symptom classifier with interactive state-wise cluster map of India (`4★`) | `Python` · `Scikit-Learn` · `Streamlit` |
-| [**Spam Email Detection**](https://github.com/po0mpomm/Spam-Email-Detection-NLP-Deep-Learning-) | End-to-end NLP &amp; Deep Learning spam classifier with interactive frontend | `TypeScript` · `NLP` |
-| [**IBM Watsonx GenAI**](https://github.com/po0mpomm/IBM-Watsonx-GEN-AI-Project-) | Generative AI notebooks exploring IBM Watsonx foundation models (`2★`) | `Jupyter` · `GenAI` |
-| [**Fetho**](https://github.com/po0mpomm/Fetho) | Creative production studio &amp; educational web experience featuring `Astronaut.glb` | `Three.js` · `WebGL` · `GSAP` |
-| [**HobbyFi Copilot**](https://github.com/po0mpomm/HobbyFi_Copilot) | `pnpm` monorepo portal with natural-language AI tool orchestration via Mastra | `TypeScript` · `Next.js` · `Prisma` |
-| [**Uptime Monitor**](https://github.com/po0mpomm/Uptime_Monitor) | 4-container URL ping service with live up/down dashboard &amp; health checks | `FastAPI` · `Next.js` · `PostgreSQL` |
-| [**Stratum V2 UI (`sv2-ui`)**](https://github.com/po0mpomm/sv2-ui) | Open-source fork supporting Summer of Bitcoin 2025/2026 exploration | `Open Source` |
-| [**Ecom-cart**](https://github.com/po0mpomm/Ecom-cart) / [**DSA Challenge**](https://github.com/po0mpomm/DSA_CHALLENGE) | Shopping cart state app (`4★`) &amp; structured Python DSA log paired with [NeetCode](https://neetcode.io/practice?subpage=practice) | `JavaScript` · `Python` |
-
-</details>
-
-<br/><br/>
-
-<!-- EXPERIENCE LEDGER — open-air hairline markdown, zero glowing cards -->
+<!-- EXPERIENCE — 2x2 Lusion checkerboard grid with REAL official company logos -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/exp-header.svg" />
@@ -134,12 +66,44 @@
   </picture>
 </div>
 
-| Period | Role &amp; Company | Impact |
-| :--- | :--- | :--- |
-| `Oct 2026 – Present` | **Full Stack Agentic AI Engineer**<br/>xCroTek IT Solutions B.V. · *Hybrid* | End-to-end healthcare AI products translating clinical workflows into production software. LangChain &amp; LangGraph multi-agent orchestration, tool calling, RAG, and human-in-the-loop flows across `Next.js`, `FastAPI`, `Django`, `PostgreSQL`, and vector databases. |
-| `Apr 2026 – Jul 2026` | **Artificial Intelligence Intern**<br/>Novalantis · *Remote* | Architected **PashuSetu** for the Government of Jharkhand — offline-first `React Native` (`WatermelonDB`) on `Supabase`, disease surveillance, QR-tracked veterinary LIMS, live GIS vet map, and RAG copilot. Built atomic Postgres-queue lead-gen workers with LLM scoring, `Brevo API` outreach (auto-send / human review / block), and `HubSpot CRM` sync on `AWS`. |
-| `Nov 2025 – Feb 2026` | **Web &amp; Automation Analyst Intern**<br/>LabelNest India Pvt. Ltd. · *Bangalore* | Designed and developed the company's official website focused on responsive UI and performance. Contributed to HRMS workflow automation, plus data collection, validation, analysis, and reporting. |
-| `Jan 2024 – Jul 2024` | **UI/UX Full Stack Intern**<br/>MIXLabs Creative Pvt. Ltd. · *Pune* | Contributed to UX design and digital product delivery ensuring clean design-to-development handoff. Built and iterated frontend components reducing design-code inconsistencies. |
+<br/>
+
+<p align="center">
+  <a href="https://xcrotek.com/"><img alt="xCroTek IT Solutions B.V." src="./assets/img/exp-xcrotek.webp" width="49%" /></a>
+  <a href="https://portfolio-one-sigma-usqf944nac.vercel.app/"><img alt="Novalantis" src="./assets/img/exp-novalantis.webp" width="49%" /></a>
+</p>
+<p align="center">
+  <a href="https://xcrotek.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/cap-xcrotek.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/light/cap-xcrotek.svg" /><img alt="xCroTek IT Solutions B.V. — Full Stack Agentic AI Engineer" src="./assets/dark/cap-xcrotek.svg" width="49%" /></picture></a>
+  <a href="https://portfolio-one-sigma-usqf944nac.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/cap-novalantis.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/light/cap-novalantis.svg" /><img alt="Novalantis — Artificial Intelligence Intern" src="./assets/dark/cap-novalantis.svg" width="49%" /></picture></a>
+</p>
+
+<br/>
+
+<p align="center">
+  <a href="https://portfolio-one-sigma-usqf944nac.vercel.app/"><img alt="LabelNest India Pvt. Ltd." src="./assets/img/exp-labelnest.webp" width="49%" /></a>
+  <a href="https://portfolio-one-sigma-usqf944nac.vercel.app/"><img alt="MIXLabs Creative Pvt. Ltd." src="./assets/img/exp-mixlabs.webp" width="49%" /></a>
+</p>
+<p align="center">
+  <a href="https://portfolio-one-sigma-usqf944nac.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/cap-labelnest.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/light/cap-labelnest.svg" /><img alt="LabelNest India Pvt. Ltd. — Web & Automation Analyst Intern" src="./assets/dark/cap-labelnest.svg" width="49%" /></picture></a>
+  <a href="https://portfolio-one-sigma-usqf944nac.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/cap-mixlabs.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/light/cap-mixlabs.svg" /><img alt="MIXLabs Creative Pvt. Ltd. — UI/UX Full Stack Intern" src="./assets/dark/cap-mixlabs.svg" width="49%" /></picture></a>
+</p>
+
+<br/>
+
+<details>
+<summary>Full role details, outcomes &amp; education</summary>
+<br/>
+
+- **xCroTek IT Solutions B.V.** — *Full Stack Agentic AI Engineer* (`Oct 2026 – Present · Hybrid`)  
+  End-to-end healthcare AI products translating clinical workflows into reliable software. LangChain &amp; LangGraph multi-agent orchestration, tool calling, RAG, and human-in-the-loop flows across `Next.js`, `FastAPI`, `Django`, `PostgreSQL`, and vector databases.
+- **Novalantis** — *Artificial Intelligence Intern* (`Apr 2026 – Jul 2026 · Remote`)  
+  Architected **PashuSetu** for the Government of Jharkhand — offline-first `React Native` (`WatermelonDB`) on `Supabase`, disease surveillance, QR-tracked veterinary LIMS, live GIS vet map, and RAG copilot. Built atomic Postgres-queue lead-gen workers with LLM scoring, `Brevo API` outreach (auto-send / human review / block), and `HubSpot CRM` sync on `AWS`.
+- **LabelNest India Pvt. Ltd.** — *Web &amp; Automation Analyst Intern* (`Nov 2025 – Feb 2026 · Bangalore`)  
+  Designed and developed the company's official website focused on responsive UI and performance. Contributed to HRMS workflow automation, plus data collection, validation, analysis, and reporting.
+- **MIXLabs Creative Pvt. Ltd.** — *UI/UX Full Stack Intern* (`Jan 2024 – Jul 2024 · Pune`)  
+  Contributed to UX design and digital product delivery ensuring clean design-to-development handoff. Built and iterated frontend components reducing design-code inconsistencies.
+
+</details>
 
 <br/>
 
@@ -169,6 +133,27 @@
 | **Web, Mobile, Cloud &amp; Tools** | Python · TypeScript · JavaScript · SQL · React.js · Next.js · React Native (WatermelonDB) · Three.js / WebGL · GSAP · Django · FastAPI · Node.js · Streamlit · PostgreSQL · Supabase · MongoDB · Prisma · Docker · AWS · Git · Postman |
 
 <br/>
+
+<details>
+<summary>Selected repositories &amp; live builds (18+ links)</summary>
+<br/>
+
+| Project | Summary | Stack |
+| :--- | :--- | :--- |
+| [**Lodestar**](https://github.com/po0mpomm/Lodestar-multi-agent-AI-system) | Multi-agent research assistant with Agno AgentOS, hybrid DuckDB RAG, 10/10 routing &amp; 131 passing tests | `Python` · `Agno` · `DuckDB` |
+| [**LILENS**](https://lilens.vercel.app) | 3D PBR + 2D spatial telemetry &amp; match-replay workstation (89.1K rows, live Vercel demo) | `React 19` · `Three.js` · `TS` |
+| [**BabyBloom AI**](https://baby-bloom-seven.vercel.app) | Two-stage RAG neonatal health assistant (`all-MiniLM-L6-v2` + FAISS + Cohere `rerank-english-v3.0` + Groq LLaMA 3.1) | `LangChain` · `FAISS` · `Next.js` |
+| [**Dukaan Growth Worker**](https://github.com/po0mpomm/Dukaan-Growth-Worker) | Local-first autonomous retail AI worker with FIFO udhaar aging, EN/HI TTS &amp; W1–W7/G1–G9 guardrails | `FastAPI` · `Next.js` · `Docker` |
+| [**AI Sales Team**](https://github.com/po0mpomm/AI_Sales_Team_Claude) | 5 parallel subagents &amp; 14-skill outbound intelligence engine inside Claude Code CLI (BANT + MEDDIC) | `Claude Code` · `Skills` · `Python` |
+| [**Anvaya Voice Assistant**](https://github.com/po0mpomm/AI-Voice-Agent) | Bilingual EN/HI 3D AI voice agent powered by Gemini &amp; FastAPI (`5★`) | `FastAPI` · `Gemini` · `3D UI` |
+| [**Dwello AI**](https://github.com/po0mpomm/Real-estate-n8n-Agent) | Real estate AI agent automating discovery across 500+ listings via n8n (~60% less manual research) | `n8n` · `Python` · `ML APIs` |
+| [**LeadPilot**](https://github.com/po0mpomm/LeadPilot) | Event-driven lead ingestion, LLM ICP scoring &amp; outreach across Apollo, HubSpot, Brevo &amp; Supabase | `Python` · `Next.js` · `Docker` |
+| [**Legal AI Assistant**](https://github.com/po0mpomm/Legal-AI-Assistant) | OCR contract parsing, LegalBERT clause classification &amp; Gemini RAG Q&amp;A | `TypeScript` · `FAISS` · `Gemini` |
+| [**Disease Outbreak Predictor**](https://github.com/po0mpomm/Disease-Prediction-model) | Random Forest symptom classifier with interactive India cluster map (`4★`) | `Python` · `Scikit-Learn` |
+| [**Fetho**](https://github.com/po0mpomm/Fetho) · [**HobbyFi**](https://github.com/po0mpomm/HobbyFi_Copilot) · [**Uptime Monitor**](https://github.com/po0mpomm/Uptime_Monitor) | Creative 3D studio web, Mastra AI monorepo portal &amp; 4-container URL ping monitor | `Three.js` · `Prisma` · `Postgres` |
+| [**sv2-ui**](https://github.com/po0mpomm/sv2-ui) · [**Ecom-cart**](https://github.com/po0mpomm/Ecom-cart) · [**DSA Challenge**](https://github.com/po0mpomm/DSA_CHALLENGE) | Summer of Bitcoin OSS fork, shopping cart app (`4★`) &amp; Python DSA log (`1★`) | `OSS` · `JS` · `Python` |
+
+</details>
 
 <details>
 <summary>GitHub contribution streak &amp; activity snapshot</summary>
