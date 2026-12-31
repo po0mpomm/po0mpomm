@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 154" width="1200" height="154" role="img" aria-label="Anvaya Arsha — Precision Hardware Spec Header">
+<title>Anvaya Arsha — Precision Hardware Spec Header</title>
+<defs>
+
+    <linearGradient id="hhSurf" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1c2028"/>
+      <stop offset="100%" stop-color="#101318"/>
+    </linearGradient>
+    <linearGradient id="hhEdge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#525a6a" stop-opacity="0.92"/>
+      <stop offset="45%" stop-color="#262b35" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#171a21" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="hhKey" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#242933"/>
+      <stop offset="100%" stop-color="#161920"/>
+    </linearGradient>
+    <linearGradient id="hhKeyHi" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e8ecf2"/>
+      <stop offset="100%" stop-color="#bfc6d1"/>
+    </linearGradient>
+    <linearGradient id="hhSheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="hhClip"><rect x="1" y="1" width="1198" height="152" rx="20"/></clipPath>
+</defs>
+<style>
+    @keyframes sweep { 0% { transform: translateX(-420px) skewX(-20deg); } 55%,100% { transform: translateX(1500px) skewX(-20deg); } }
+    @keyframes breathe { 0%,100% { opacity: 1; } 50% { opacity: 0.35; } }
+    .shn { animation: sweep 7.5s cubic-bezier(0.4,0,0.2,1) infinite; }
+    .ld { animation: breathe 2.4s ease-in-out infinite; }
+    </style>
+
+    <g clip-path="url(#hhClip)">
+      <rect x="1" y="1" width="1198" height="152" rx="20" fill="url(#hhSurf)" stroke="url(#hhEdge)" stroke-width="1.25"/><line x1="21" y1="2.2" x2="1179" y2="2.2" stroke="#525a6a" stroke-opacity="0.55" stroke-width="1"/>
+      <rect x="0" y="0" width="240" height="154" fill="url(#hhSheen)" class="shn"/>
+
+      <!-- Top micro spec line -->
+      <circle cx="38" cy="30" r="3.6" fill="#e5e9f0" class="ld"/>
+      <text x="50" y="34" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="10.2" font-weight="600" fill="#9ea5b2" letter-spacing="1.6">XCROTEK IT SOLUTIONS B.V.  ·  FULL STACK AGENTIC AI ENGINEER</text>
+      <text x="1166" y="34" text-anchor="end" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="10" fill="#676e7b" letter-spacing="1.4">SPEC 2026  ·  12.97°N 77.59°E</text>
+      <line x1="34" y1="50" x2="1166" y2="50" stroke="#252933" stroke-width="1"/>
+
+      <!-- Display identity -->
+      <text x="34" y="114" font-family="'SF Pro Display', 'Inter', 'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="56" font-weight="700" fill="#f3f5f8" letter-spacing="-2.2">Anvaya Arsha</text>
+      <text x="1166" y="94" text-anchor="end" font-family="'SF Pro Display', 'Inter', 'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="500" fill="#9ea5b2">Agentic AI · Grounded RAG · Full-Stack Systems</text>
+      <text x="1166" y="117" text-anchor="end" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="10.4" fill="#676e7b" letter-spacing="1.1">VIT '26 · HEALTH INFORMATICS  ·  SUMMER OF BITCOIN '25/'26</text>
+    </g>
+    <rect x="1" y="1" width="1198" height="152" rx="20" fill="none" stroke="url(#hhEdge)" stroke-width="1.25"/>
+    
+</svg>

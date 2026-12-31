@@ -1,11 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 56" width="192" height="56" role="img" aria-label="NEETCODE">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 52" width="192" height="52" role="img" aria-label="NEETCODE">
 <title>NEETCODE</title>
+<defs>
+
+    <linearGradient id="hbSurf" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#eceef2"/>
+    </linearGradient>
+    <linearGradient id="hbEdge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.92"/>
+      <stop offset="45%" stop-color="#d2d6de" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#b8bec8" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="hbKey" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#eceff3"/>
+    </linearGradient>
+    <linearGradient id="hbKeyHi" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#252930"/>
+      <stop offset="100%" stop-color="#111317"/>
+    </linearGradient>
+    <linearGradient id="hbSheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    
+</defs>
 
 
-    <rect x="6" y="6" width="184" height="48" rx="14" fill="#161618"/><rect x="2" y="2" width="184" height="48" rx="14" fill="#c9583c" stroke="#161618" stroke-width="1.6"/>
-    <g transform="translate(27,26)" stroke="#fff8f5" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="-2.5,-4.5 -6.5,0 -2.5,4.5"/><polyline points="2.5,-4.5 6.5,0 2.5,4.5"/><line x1="1" y1="-5.5" x2="-1" y2="5.5"/></g>
-    <text x="48" y="24" font-family="'Segoe UI', 'Helvetica Neue', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="13.2" font-weight="800" fill="#fff8f5" letter-spacing="0.4">NEETCODE</text>
-    <text x="48" y="39" font-family="'IBM Plex Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="8.8" fill="#fff8f5" opacity="0.78">dsa practice</text>
-    <text x="174" y="27" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="13" font-weight="800" fill="#fff8f5">↗</text>
+    <rect x="1" y="1" width="190" height="50" rx="13" fill="url(#hbSurf)" stroke="url(#hbEdge)" stroke-width="1.2"/>
+    <line x1="16" y1="2.2" x2="176" y2="2.2" stroke="#ffffff" stroke-opacity="0.35" stroke-width="1"/>
+    <g transform="translate(26,26)" stroke="#101216" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><polyline points="-2.5,-4.5 -6.5,0 -2.5,4.5"/><polyline points="2.5,-4.5 6.5,0 2.5,4.5"/><line x1="1" y1="-5.5" x2="-1" y2="5.5"/></g>
+    <text x="46" y="23.5" font-family="'SF Pro Display', 'Inter', 'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="12.2" font-weight="700" fill="#101216" letter-spacing="0.8">NEETCODE</text>
+    <text x="46" y="37.5" font-family="'SF Mono', 'IBM Plex Mono', ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="8.6" fill="#757b87" opacity="1">dsa practice</text>
+    <text x="176" y="30" text-anchor="end" font-family="'SF Pro Display', 'Inter', 'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="500" fill="#101216" opacity="0.85">↗</text>
     
 </svg>
