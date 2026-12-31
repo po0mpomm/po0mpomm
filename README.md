@@ -113,7 +113,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/edu-bento.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/light/edu-bento.svg" />
-      <img alt="Education &amp; Recognition — VIT Vellore (B.Tech CSE Health Informatics, 7.7/10 CGPA), Summer of Bitcoin '25/'26 Proposal Round, Head of Design VITronix Club, Core Member Sports Club" src="./assets/dark/edu-bento.svg" width="100%" />
+      <img alt="Education &amp; Recognition — VIT Bhopal (B.Tech CSE Health Informatics, 2022–2026), Summer of Bitcoin '25/'26 Proposal Round, Head of Design VITronix Club, Core Member Sports Club" src="./assets/dark/edu-bento.svg" width="100%" />
     </picture>
   </a>
 </div>
@@ -138,7 +138,7 @@
 
 <p align="center">
   <a href="https://github.com/po0mpomm/Lodestar-multi-agent-AI-system"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/cap-agent.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/light/cap-agent.svg" /><img alt="Agentic AI &amp; Automation — LangGraph, Agno AgentOS, MCP, Claude Code, n8n, Tool Calling, Multi-Agent Orchestration, HITL Flows, Skills, AI Workflow Automation, Brevo API, HubSpot CRM, Postgres Queues" src="./assets/dark/cap-agent.svg" width="49%" /></picture></a>
-  <a href="https://lilens.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/cap-stack.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/light/cap-stack.svg" /><img alt="Full-Stack &amp; Cloud — Python, TypeScript, React.js, Next.js, FastAPI, Docker, JavaScript, SQL, React Native, WatermelonDB, Three.js, GSAP, Django, Node.js, Streamlit, PostgreSQL, Supabase, MongoDB, Prisma, AWS, Git, Postman" src="./assets/dark/cap-stack.svg" width="49%" /></picture></a>
+  <a href="https://lilens.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/cap-stack.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/light/cap-stack.svg" /><img alt="Full-Stack &amp; Cloud — Python, TypeScript, React.js, Next.js, FastAPI, Docker, Kubernetes, Figma, Node.js, Supabase, AWS, JavaScript, SQL, Django, PostgreSQL, MongoDB, Prisma, React Native, WatermelonDB, Three.js, GSAP, Streamlit, Git, Postman" src="./assets/dark/cap-stack.svg" width="49%" /></picture></a>
 </p>
 
 <br/>
