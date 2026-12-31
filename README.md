@@ -1,216 +1,226 @@
 <a id="top"></a>
 
+<!-- ══════════════════════════════════════════════════════════════════════ -->
+<!-- HERO BENTO — Broadcast Oxblood + Tactile Marigold & Sage Stickers      -->
+<!-- ══════════════════════════════════════════════════════════════════════ -->
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/header.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/light/header.svg" />
-    <img alt="Anvaya Arsha" src="./assets/dark/header.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/hero-bento.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/light/hero-bento.svg" />
+    <img alt="Anvaya Arsha — Full Stack Agentic AI Engineer" src="./assets/dark/hero-bento.svg" width="100%" />
   </picture>
 </div>
 
 <br/>
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/hero-title.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/light/hero-title.svg" />
-    <img alt="I design and engineer agentic AI systems that are built to run in production." src="./assets/dark/hero-title.svg" width="100%" />
-  </picture>
-</div>
-
-<div align="center">
-  <a href="https://portfolio-one-sigma-usqf944nac.vercel.app/">
-    <img alt="Sculptural 3D stage — obsidian, porcelain off-white, and electric cobalt blue glass" src="./assets/img/hero-stage.webp" width="100%" />
-  </a>
-</div>
-
-<br/>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/cross-explore.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/light/cross-explore.svg" />
-    <img alt="Scroll to explore" src="./assets/dark/cross-explore.svg" width="100%" />
-  </picture>
-</div>
-
-<br/>
-
+<!-- ══════════════════════════════════════════════════════════════════════ -->
+<!-- TACTILE ACTION DOCK (Every button individually clickable)              -->
+<!-- ══════════════════════════════════════════════════════════════════════ -->
 <p align="center">
-  <a href="mailto:anvayaarsha2003@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/pill-talk.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/light/pill-talk.svg" /><img alt="Let's talk" src="./assets/dark/pill-talk.svg" width="15.8%" /></picture></a>
-  <a href="https://portfolio-one-sigma-usqf944nac.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/pill-portfolio.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/light/pill-portfolio.svg" /><img alt="Portfolio" src="./assets/dark/pill-portfolio.svg" width="15.8%" /></picture></a>
-  <a href="https://www.linkedin.com/in/anvaya-arsha/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/pill-linkedin.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/light/pill-linkedin.svg" /><img alt="LinkedIn" src="./assets/dark/pill-linkedin.svg" width="15.8%" /></picture></a>
-  <a href="https://www.behance.net/anvayaarsha1"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/pill-behance.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/light/pill-behance.svg" /><img alt="Behance" src="./assets/dark/pill-behance.svg" width="15.8%" /></picture></a>
-  <a href="https://neetcode.io/practice?subpage=practice"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/pill-neetcode.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/light/pill-neetcode.svg" /><img alt="NeetCode" src="./assets/dark/pill-neetcode.svg" width="15.8%" /></picture></a>
-  <a href="https://github.com/po0mpomm/RESUME"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/pill-resume.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/light/pill-resume.svg" /><img alt="Resume" src="./assets/dark/pill-resume.svg" width="15.8%" /></picture></a>
+  <a href="mailto:anvayaarsha2003@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/btn-email.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/light/btn-email.svg" /><img alt="Email" src="./assets/dark/btn-email.svg" width="15.8%" /></picture></a>
+  <a href="https://portfolio-one-sigma-usqf944nac.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/btn-portfolio.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/light/btn-portfolio.svg" /><img alt="Portfolio" src="./assets/dark/btn-portfolio.svg" width="15.8%" /></picture></a>
+  <a href="https://www.linkedin.com/in/anvaya-arsha/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/btn-linkedin.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/light/btn-linkedin.svg" /><img alt="LinkedIn" src="./assets/dark/btn-linkedin.svg" width="15.8%" /></picture></a>
+  <a href="https://www.behance.net/anvayaarsha1"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/btn-behance.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/light/btn-behance.svg" /><img alt="Behance" src="./assets/dark/btn-behance.svg" width="15.8%" /></picture></a>
+  <a href="https://neetcode.io/practice?subpage=practice"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/btn-neetcode.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/light/btn-neetcode.svg" /><img alt="NeetCode" src="./assets/dark/btn-neetcode.svg" width="15.8%" /></picture></a>
+  <a href="https://github.com/po0mpomm/RESUME"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/btn-resume.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/light/btn-resume.svg" /><img alt="Resume" src="./assets/dark/btn-resume.svg" width="15.8%" /></picture></a>
 </p>
 
-<br/><br/>
+<br/>
+
+<!-- ══════════════════════════════════════════════════════════════════════ -->
+<!-- 01 // ABOUT ME (Visual Bento — Scannable in 3 Seconds)                 -->
+<!-- ══════════════════════════════════════════════════════════════════════ -->
+<a id="about"></a>
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/intro-band.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/light/intro-band.svg" />
-    <img alt="Real Systems, Built to Ship." src="./assets/dark/intro-band.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/sec-about.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/light/sec-about.svg" />
+    <img alt="01 About Me" src="./assets/dark/sec-about.svg" width="100%" />
   </picture>
 </div>
 
-<br/><br/>
-
-<!-- FEATURED WORK — 2-column Lusion editorial checkerboard -->
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/works-header.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/light/works-header.svg" />
-    <img alt="Featured Work" src="./assets/dark/works-header.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/about-bento.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/light/about-bento.svg" />
+    <img alt="About Me Bento — Anvaya Arsha" src="./assets/dark/about-bento.svg" width="100%" />
   </picture>
 </div>
 
 <br/>
 
-<p align="center">
-  <a href="https://github.com/po0mpomm/Lodestar-multi-agent-AI-system"><img alt="Lodestar" src="./assets/img/work-lodestar.webp" width="49%" /></a>
-  <a href="https://lilens.vercel.app"><img alt="LILENS" src="./assets/img/work-lilens.webp" width="49%" /></a>
-</p>
-<p align="center">
-  <a href="https://github.com/po0mpomm/Lodestar-multi-agent-AI-system"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/cap-lodestar.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/light/cap-lodestar.svg" /><img alt="Lodestar — Multi-Agent AI" src="./assets/dark/cap-lodestar.svg" width="49%" /></picture></a>
-  <a href="https://lilens.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/cap-lilens.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/light/cap-lilens.svg" /><img alt="LILENS — 3D Spatial Telemetry" src="./assets/dark/cap-lilens.svg" width="49%" /></picture></a>
-</p>
+<!-- ══════════════════════════════════════════════════════════════════════ -->
+<!-- 02 // TECH STACK (Keycap Bento — Featured Spotlight)                   -->
+<!-- ══════════════════════════════════════════════════════════════════════ -->
+<a id="stack"></a>
 
-<br/>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/sec-stack.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/light/sec-stack.svg" />
+    <img alt="02 Tech Stack" src="./assets/dark/sec-stack.svg" width="100%" />
+  </picture>
+</div>
 
-<p align="center">
-  <a href="https://github.com/po0mpomm/Dukaan-Growth-Worker"><img alt="Dukaan Growth Worker" src="./assets/img/work-dukaan.webp" width="49%" /></a>
-  <a href="https://baby-bloom-seven.vercel.app"><img alt="BabyBloom AI" src="./assets/img/work-babybloom.webp" width="49%" /></a>
-</p>
-<p align="center">
-  <a href="https://github.com/po0mpomm/Dukaan-Growth-Worker"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/cap-dukaan.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/light/cap-dukaan.svg" /><img alt="Dukaan Growth Worker" src="./assets/dark/cap-dukaan.svg" width="49%" /></picture></a>
-  <a href="https://baby-bloom-seven.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/cap-babybloom.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/light/cap-babybloom.svg" /><img alt="BabyBloom AI" src="./assets/dark/cap-babybloom.svg" width="49%" /></picture></a>
-</p>
-
-<br/>
-
-<p align="center">
-  <a href="https://github.com/po0mpomm/AI_Sales_Team_Claude"><img alt="AI Sales Team" src="./assets/img/work-sales.webp" width="49%" /></a>
-  <a href="https://github.com/po0mpomm/AI-Voice-Agent"><img alt="Anvaya Voice Assistant" src="./assets/img/work-voice.webp" width="49%" /></a>
-</p>
-<p align="center">
-  <a href="https://github.com/po0mpomm/AI_Sales_Team_Claude"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/cap-sales.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/light/cap-sales.svg" /><img alt="AI Sales Team" src="./assets/dark/cap-sales.svg" width="49%" /></picture></a>
-  <a href="https://github.com/po0mpomm/AI-Voice-Agent"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/cap-voice.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/light/cap-voice.svg" /><img alt="Anvaya Voice Assistant" src="./assets/dark/cap-voice.svg" width="49%" /></picture></a>
-</p>
-
-<br/>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/tech-bento.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/light/tech-bento.svg" />
+    <img alt="Tech Stack Keycap Bento — Full Resume & Repo Skills" src="./assets/dark/tech-bento.svg" width="100%" />
+  </picture>
+</div>
 
 <details>
-<summary>More selected builds &amp; archive (13 repositories)</summary>
+<summary><b>Interactive Stack Badges (With Logos)</b></summary>
 <br/>
 
-| Project | Summary | Stack |
-| :--- | :--- | :--- |
-| [**Dwello AI**](https://github.com/po0mpomm/Real-estate-n8n-Agent) | Real estate AI agent automating discovery across 500+ listings via n8n (~60% less manual research) + Bengaluru house-price ML model | `n8n` · `Python` · `ML APIs` |
-| **Automated Blog Generation** | Stateful LangGraph multi-agent pipeline (planner, researcher, writer) for end-to-end editorial drafting | `LangGraph` · `Python` |
-| [**LeadPilot**](https://github.com/po0mpomm/LeadPilot) | Event-driven lead ingestion, LLM ICP scoring &amp; personalized outreach across Apollo, HubSpot, Brevo &amp; Supabase | `Python` · `Next.js` · `Docker` |
-| [**Legal AI Assistant**](https://github.com/po0mpomm/Legal-AI-Assistant) | OCR contract parsing, LegalBERT clause classification, Critical–Low risk detection &amp; Gemini RAG Q&amp;A | `TypeScript` · `FAISS` · `Gemini` |
-| [**BabyBloom RAG Engine**](https://github.com/po0mpomm/BabyBloom-Assistant) | `all-MiniLM-L6-v2` top-15 FAISS retrieval → Cohere `rerank-english-v3.0` → Groq LLaMA 3.1 with `create_history_aware_retriever` | `LangChain` · `FAISS` · `Groq` |
-| [**Disease Outbreak Predictor**](https://github.com/po0mpomm/Disease-Prediction-model) | Random Forest symptom classifier with interactive state-wise cluster map of India (`4★`) | `Python` · `Scikit-Learn` · `Streamlit` |
-| [**Spam Email Detection**](https://github.com/po0mpomm/Spam-Email-Detection-NLP-Deep-Learning-) | End-to-end NLP &amp; Deep Learning spam classifier with interactive frontend | `TypeScript` · `NLP` |
-| [**IBM Watsonx GenAI**](https://github.com/po0mpomm/IBM-Watsonx-GEN-AI-Project-) | Generative AI notebooks exploring IBM Watsonx foundation models (`2★`) | `Jupyter` · `GenAI` |
-| [**Fetho**](https://github.com/po0mpomm/Fetho) | Creative production studio &amp; educational web experience featuring `Astronaut.glb` | `Three.js` · `WebGL` · `GSAP` |
-| [**HobbyFi Copilot**](https://github.com/po0mpomm/HobbyFi_Copilot) | `pnpm` monorepo portal with natural-language AI tool orchestration via Mastra | `TypeScript` · `Next.js` · `Prisma` |
-| [**Uptime Monitor**](https://github.com/po0mpomm/Uptime_Monitor) | 4-container URL ping service with live up/down dashboard &amp; health checks | `FastAPI` · `Next.js` · `PostgreSQL` |
-| [**Stratum V2 UI (`sv2-ui`)**](https://github.com/po0mpomm/sv2-ui) | Open-source fork supporting Summer of Bitcoin 2025/2026 exploration | `Open Source` |
-| [**Ecom-cart**](https://github.com/po0mpomm/Ecom-cart) / [**DSA Challenge**](https://github.com/po0mpomm/DSA_CHALLENGE) | Shopping cart state app (`4★`) &amp; structured Python DSA log paired with [NeetCode](https://neetcode.io/practice?subpage=practice) | `JavaScript` · `Python` |
+<p align="center">
+  <img alt="Python" src="https://img.shields.io/badge/Python-17181c?style=for-the-badge&logo=python&logoColor=f0c14b" />
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-17181c?style=for-the-badge&logo=typescript&logoColor=f0ede4" />
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-17181c?style=for-the-badge&logo=javascript&logoColor=f0c14b" />
+  <img alt="LangChain" src="https://img.shields.io/badge/LangChain-17181c?style=for-the-badge&logo=langchain&logoColor=4fa88d" />
+  <img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-8c1d24?style=for-the-badge&logoColor=f7ece8" />
+  <img alt="MCP" src="https://img.shields.io/badge/MCP-f0c14b?style=for-the-badge&logoColor=141416" />
+  <img alt="Claude Code" src="https://img.shields.io/badge/Claude_Code_+_Skills-17181c?style=for-the-badge&logo=anthropic&logoColor=d96b4d" />
+  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-17181c?style=for-the-badge&logo=pytorch&logoColor=d96b4d" />
+  <img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-17181c?style=for-the-badge&logo=tensorflow&logoColor=f0c14b" />
+  <img alt="Scikit-Learn" src="https://img.shields.io/badge/Scikit--Learn-17181c?style=for-the-badge&logo=scikitlearn&logoColor=f0c14b" />
+  <img alt="Pandas" src="https://img.shields.io/badge/Pandas-17181c?style=for-the-badge&logo=pandas&logoColor=f0ede4" />
+  <img alt="NumPy" src="https://img.shields.io/badge/NumPy-17181c?style=for-the-badge&logo=numpy&logoColor=f0ede4" />
+  <img alt="DuckDB" src="https://img.shields.io/badge/DuckDB-17181c?style=for-the-badge&logo=duckdb&logoColor=f0c14b" />
+  <img alt="FAISS" src="https://img.shields.io/badge/FAISS-397a67?style=for-the-badge&logoColor=f4f9f7" />
+  <img alt="Cohere" src="https://img.shields.io/badge/Cohere_Rerank-17181c?style=for-the-badge&logoColor=4fa88d" />
+  <img alt="LLaMA 3.1" src="https://img.shields.io/badge/LLaMA_3.1-17181c?style=for-the-badge&logo=meta&logoColor=f0ede4" />
+  <img alt="Gemini" src="https://img.shields.io/badge/Gemini_API-17181c?style=for-the-badge&logo=googlegemini&logoColor=f0ede4" />
+  <img alt="React" src="https://img.shields.io/badge/React.js-17181c?style=for-the-badge&logo=react&logoColor=f0ede4" />
+  <img alt="React Native" src="https://img.shields.io/badge/React_Native-17181c?style=for-the-badge&logo=react&logoColor=4fa88d" />
+  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-17181c?style=for-the-badge&logo=nextdotjs&logoColor=f0ede4" />
+  <img alt="Django" src="https://img.shields.io/badge/Django-397a67?style=for-the-badge&logo=django&logoColor=f4f9f7" />
+  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-17181c?style=for-the-badge&logo=fastapi&logoColor=4fa88d" />
+  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-17181c?style=for-the-badge&logo=nodedotjs&logoColor=4fa88d" />
+  <img alt="Three.js" src="https://img.shields.io/badge/Three.js-17181c?style=for-the-badge&logo=threedotjs&logoColor=f0ede4" />
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-17181c?style=for-the-badge&logo=postgresql&logoColor=f0ede4" />
+  <img alt="Supabase" src="https://img.shields.io/badge/Supabase-17181c?style=for-the-badge&logo=supabase&logoColor=4fa88d" />
+  <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-17181c?style=for-the-badge&logo=mongodb&logoColor=4fa88d" />
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-17181c?style=for-the-badge&logo=docker&logoColor=f0ede4" />
+  <img alt="AWS" src="https://img.shields.io/badge/AWS-f0c14b?style=for-the-badge&logo=amazonwebservices&logoColor=141416" />
+  <img alt="n8n" src="https://img.shields.io/badge/n8n-8c1d24?style=for-the-badge&logo=n8n&logoColor=f7ece8" />
+  <img alt="Git" src="https://img.shields.io/badge/Git-17181c?style=for-the-badge&logo=git&logoColor=d96b4d" />
+  <img alt="Postman" src="https://img.shields.io/badge/Postman-17181c?style=for-the-badge&logo=postman&logoColor=d96b4d" />
+  <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-17181c?style=for-the-badge&logo=streamlit&logoColor=d96b4d" />
+</p>
 
 </details>
 
-<br/><br/>
+<br/>
 
-<!-- EXPERIENCE LEDGER — open-air hairline markdown, zero glowing cards -->
+<!-- ══════════════════════════════════════════════════════════════════════ -->
+<!-- 03 // EXPERIENCE (2x2 Visual Cards — Zero Boring Tables)               -->
+<!-- ══════════════════════════════════════════════════════════════════════ -->
+<a id="experience"></a>
+
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/exp-header.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/light/exp-header.svg" />
-    <img alt="Experience" src="./assets/dark/exp-header.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/sec-exp.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/light/sec-exp.svg" />
+    <img alt="03 Experience" src="./assets/dark/sec-exp.svg" width="100%" />
   </picture>
 </div>
 
-| Period | Role &amp; Company | Impact |
-| :--- | :--- | :--- |
-| `Oct 2026 – Present` | **Full Stack Agentic AI Engineer**<br/>xCroTek IT Solutions B.V. · *Hybrid* | End-to-end healthcare AI products translating clinical workflows into production software. LangChain &amp; LangGraph multi-agent orchestration, tool calling, RAG, and human-in-the-loop flows across `Next.js`, `FastAPI`, `Django`, `PostgreSQL`, and vector databases. |
-| `Apr 2026 – Jul 2026` | **Artificial Intelligence Intern**<br/>Novalantis · *Remote* | Architected **PashuSetu** for the Government of Jharkhand — offline-first `React Native` (`WatermelonDB`) on `Supabase`, disease surveillance, QR-tracked veterinary LIMS, live GIS vet map, and RAG copilot. Built atomic Postgres-queue lead-gen workers with LLM scoring, `Brevo API` outreach (auto-send / human review / block), and `HubSpot CRM` sync on `AWS`. |
-| `Nov 2025 – Feb 2026` | **Web &amp; Automation Analyst Intern**<br/>LabelNest India Pvt. Ltd. · *Bangalore* | Designed and developed the company's official website focused on responsive UI and performance. Contributed to HRMS workflow automation, plus data collection, validation, analysis, and reporting. |
-| `Jan 2024 – Jul 2024` | **UI/UX Full Stack Intern**<br/>MIXLabs Creative Pvt. Ltd. · *Pune* | Contributed to UX design and digital product delivery ensuring clean design-to-development handoff. Built and iterated frontend components reducing design-code inconsistencies. |
-
-<br/>
-
-**Education &amp; Recognition**
-
-- **Vellore Institute of Technology (VIT)**, 2022–2026 — B.Tech in Computer Science &amp; Engineering *(Specialization in Health Informatics)* · CGPA `7.7 / 10`
-- **Summer of Bitcoin 2025/2026** — Advanced to the **Proposal Round** for research, problem-solving, and open-source contributions
-- **Head of Design, VITronix Club** — Directed UI/UX initiatives, led a team of 6 designers, and shipped event digital assets
-- **Core Member, Sports Club** — Organized 5+ tournaments for 200+ participants end-to-end
-
-<br/><br/>
-
-<!-- CAPABILITIES — quiet editorial monograph covering every verified skill -->
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/skills-header.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/light/skills-header.svg" />
-    <img alt="Capabilities" src="./assets/dark/skills-header.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/experience-bento.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/light/experience-bento.svg" />
+    <img alt="Experience Bento — 4 Industry Roles" src="./assets/dark/experience-bento.svg" width="100%" />
   </picture>
 </div>
-
-| Discipline | Stack &amp; Capabilities |
-| :--- | :--- |
-| **AI / ML &amp; Data Science** | Generative AI · Retrieval-Augmented Generation (RAG) · Natural Language Processing (NLP) · Supervised Learning · Feature Engineering · Data Analysis · Transformer Architecture · Deep Learning · PyTorch · TensorFlow · Scikit-learn · Pandas · NumPy |
-| **LLMs &amp; Retrieval** | LangChain · LLMs · Vector DB · FAISS · DuckDB · BM25 + RRF · Cohere Rerank (`rerank-english-v3.0`) · Sentence-Transformers (`all-MiniLM-L6-v2`) · LLaMA 3.1 · Groq · Gemini API · LegalBERT · Prompt Engineering · Evaluation Harnesses |
-| **Agentic AI &amp; Automation** | LangGraph · Agno AgentOS · MCP · Claude Code · Skills · Tool Calling · Multi-Agent Orchestration · Human-in-the-Loop Flows · AI Workflow Automation · n8n · Brevo API · HubSpot CRM · Postgres Atomic Queues |
-| **Web, Mobile, Cloud &amp; Tools** | Python · TypeScript · JavaScript · SQL · React.js · Next.js · React Native (WatermelonDB) · Three.js / WebGL · GSAP · Django · FastAPI · Node.js · Streamlit · PostgreSQL · Supabase · MongoDB · Prisma · Docker · AWS · Git · Postman |
-
-<br/>
 
 <details>
-<summary>GitHub contribution streak &amp; activity snapshot</summary>
+<summary><b>Open Full Role Bullet Breakdown &amp; Key Achievements</b></summary>
+<br/>
+
+- **xCroTek IT Solutions B.V.** *(Full Stack Agentic AI Engineer · Oct 2026 – Present · Hybrid)* — End-to-end healthcare AI products translating clinical workflows into reliable solutions; LangChain &amp; LangGraph tool calling, multi-agent orchestration, RAG &amp; human-in-the-loop flows; Next.js, FastAPI, Django, PostgreSQL &amp; vector DBs.
+- **Novalantis** *(AI Intern · Apr 2026 – Jul 2026 · Remote)* — Architected **PashuSetu** (Govt. of Jharkhand livestock-health platform: offline-first React Native + WatermelonDB on Supabase, disease surveillance, QR-tracked veterinary LIMS, live GIS vet map &amp; RAG copilot); built Python lead-gen workers on a Postgres queue with atomic locking, score-gated Brevo API outreach &amp; HubSpot CRM sync; deployed on AWS.
+- **LabelNest India Pvt. Ltd.** *(Web &amp; Automation Analyst Intern · Nov 2025 – Feb 2026 · Bangalore)* — Official website (responsive UI, performance &amp; UX), HRMS workflow automation, and data collection, validation, analysis &amp; reporting.
+- **MIXLabs Creative Pvt. Ltd.** *(UI/UX Full Stack Intern · Jan 2024 – Jul 2024 · Pune)* — UX design-to-dev handoff and production frontend components cutting design-code inconsistencies.
+- **VIT (`2022 – 2026`)** — B.Tech CSE *(Specialization in Health Informatics)* · CGPA `7.7 / 10`.
+- **Summer of Bitcoin `2025/2026`** — Advanced to **Proposal Round** for research, problem-solving &amp; open-source contributions.
+- **Campus Leadership** — Head of Design, **VITronix Club** (led 6 designers) · Core Member, **Sports Club** (5+ tournaments, 200+ participants).
+
+</details>
+
+<br/>
+
+<!-- ══════════════════════════════════════════════════════════════════════ -->
+<!-- 04 // ACTIVITY & SAY HELLO                                             -->
+<!-- ══════════════════════════════════════════════════════════════════════ -->
+<a id="connect"></a>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/sec-pulse.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/light/sec-pulse.svg" />
+    <img alt="04 Activity & Say Hello" src="./assets/dark/sec-pulse.svg" width="100%" />
+  </picture>
+</div>
+
+<div align="center">
+  <a href="mailto:anvayaarsha2003@gmail.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/pulse-connect.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/light/pulse-connect.svg" />
+      <img alt="GitHub Activity Heatmap and Say Hello Card" src="./assets/dark/pulse-connect.svg" width="100%" />
+    </picture>
+  </a>
+</div>
+
 <br/>
 
 <div align="center">
   <a href="https://github.com/po0mpomm">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=po0mpomm&amp;hide_border=false&amp;border=252A36&amp;border_radius=18&amp;disable_animations=true&amp;background=0D1117&amp;ring=1A2FFB&amp;fire=1A2FFB&amp;currStreakLabel=F0F1FA&amp;sideLabels=8E93A4&amp;currStreakNum=F0F1FA&amp;sideNums=F0F1FA&amp;dates=646878&amp;stroke=252A36&amp;card_width=896" />
-      <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=po0mpomm&amp;hide_border=false&amp;border=D6D9E6&amp;border_radius=18&amp;disable_animations=true&amp;background=F0F1FA&amp;ring=1A2FFB&amp;fire=1A2FFB&amp;currStreakLabel=000000&amp;sideLabels=646878&amp;currStreakNum=000000&amp;sideNums=000000&amp;dates=646878&amp;stroke=D6D9E6&amp;card_width=896" />
-      <img alt="GitHub Streak Stats" src="https://streak-stats.demolab.com?user=po0mpomm&amp;hide_border=false&amp;border=252A36&amp;border_radius=18&amp;disable_animations=true&amp;background=0D1117&amp;ring=1A2FFB&amp;fire=1A2FFB&amp;currStreakLabel=F0F1FA&amp;sideLabels=8E93A4&amp;currStreakNum=F0F1FA&amp;sideNums=F0F1FA&amp;dates=646878&amp;stroke=252A36&amp;card_width=896" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=po0mpomm&amp;hide_border=false&amp;border=30323A&amp;border_radius=18&amp;disable_animations=true&amp;background=17181C&amp;ring=F0C14B&amp;fire=D96B4D&amp;currStreakLabel=F0C14B&amp;sideLabels=9C9991&amp;currStreakNum=F4F1EA&amp;sideNums=F4F1EA&amp;dates=9C9991&amp;stroke=30323A&amp;card_width=896" />
+      <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=po0mpomm&amp;hide_border=false&amp;border=161618&amp;border_radius=18&amp;disable_animations=true&amp;background=F4F2EC&amp;ring=8C1D24&amp;fire=C9583C&amp;currStreakLabel=8C1D24&amp;sideLabels=595751&amp;currStreakNum=161618&amp;sideNums=161618&amp;dates=595751&amp;stroke=D8D4C9&amp;card_width=896" />
+      <img alt="Live GitHub Streak Stats" src="https://streak-stats.demolab.com?user=po0mpomm&amp;hide_border=false&amp;border=30323A&amp;border_radius=18&amp;disable_animations=true&amp;background=17181C&amp;ring=F0C14B&amp;fire=D96B4D&amp;currStreakLabel=F0C14B&amp;sideLabels=9C9991&amp;currStreakNum=F4F1EA&amp;sideNums=F4F1EA&amp;dates=9C9991&amp;stroke=30323A&amp;card_width=896" width="100%" />
     </picture>
   </a>
 </div>
+
+<br/>
+
+<details>
+<summary><b>Explore All Repositories &amp; Live Links Directory (Quick Jump)</b></summary>
+<br/>
+
+<p align="center">
+  <a href="https://github.com/po0mpomm/Lodestar-multi-agent-AI-system"><img alt="Lodestar" src="https://img.shields.io/badge/Lodestar-Multi--Agent_RAG-8c1d24?style=flat-square" /></a>
+  <a href="https://lilens.vercel.app"><img alt="LILENS" src="https://img.shields.io/badge/LILENS-Live_3D_Telemetry-397a67?style=flat-square" /></a>
+  <a href="https://baby-bloom-seven.vercel.app"><img alt="BabyBloom AI" src="https://img.shields.io/badge/BabyBloom_AI-Live_RAG_Demo-f0c14b?style=flat-square&logoColor=141416" /></a>
+  <a href="https://github.com/po0mpomm/Dukaan-Growth-Worker"><img alt="Dukaan Growth Worker" src="https://img.shields.io/badge/Dukaan_Growth-Edge_AI-17181c?style=flat-square" /></a>
+  <a href="https://github.com/po0mpomm/AI_Sales_Team_Claude"><img alt="AI Sales Team" src="https://img.shields.io/badge/AI_Sales_Team-Claude_Code-d96b4d?style=flat-square" /></a>
+  <a href="https://github.com/po0mpomm/AI-Voice-Agent"><img alt="Voice Assistant" src="https://img.shields.io/badge/Voice_Assistant-5★_EN/HI-8c1d24?style=flat-square" /></a>
+  <a href="https://github.com/po0mpomm/LeadPilot"><img alt="LeadPilot" src="https://img.shields.io/badge/LeadPilot-Automation-17181c?style=flat-square" /></a>
+  <a href="https://github.com/po0mpomm/Real-estate-n8n-Agent"><img alt="Dwello AI" src="https://img.shields.io/badge/Dwello_AI-n8n_Agent-397a67?style=flat-square" /></a>
+  <a href="https://github.com/po0mpomm/Legal-AI-Assistant"><img alt="Legal AI" src="https://img.shields.io/badge/Legal_AI-LegalBERT-17181c?style=flat-square" /></a>
+  <a href="https://github.com/po0mpomm/Disease-Prediction-model"><img alt="Disease Predictor" src="https://img.shields.io/badge/Disease_Map-4★_ML-d96b4d?style=flat-square" /></a>
+  <a href="https://github.com/po0mpomm/IBM-Watsonx-GEN-AI-Project-"><img alt="IBM Watsonx" src="https://img.shields.io/badge/Watsonx_GenAI-2★-17181c?style=flat-square" /></a>
+  <a href="https://github.com/po0mpomm/Fetho"><img alt="Fetho" src="https://img.shields.io/badge/Fetho-Three.js_WebGL-397a67?style=flat-square" /></a>
+  <a href="https://github.com/po0mpomm/HobbyFi_Copilot"><img alt="HobbyFi" src="https://img.shields.io/badge/HobbyFi-Mastra_AI-17181c?style=flat-square" /></a>
+  <a href="https://github.com/po0mpomm/Uptime_Monitor"><img alt="Uptime Monitor" src="https://img.shields.io/badge/Uptime_Monitor-Docker-17181c?style=flat-square" /></a>
+  <a href="https://github.com/po0mpomm/sv2-ui"><img alt="sv2-ui" src="https://img.shields.io/badge/sv2--ui-SoB_OSS-f0c14b?style=flat-square" /></a>
+  <a href="https://github.com/po0mpomm/Ecom-cart"><img alt="Ecom-cart" src="https://img.shields.io/badge/Ecom--cart-4★_JS-17181c?style=flat-square" /></a>
+  <a href="https://github.com/po0mpomm/DSA_CHALLENGE"><img alt="DSA Challenge" src="https://img.shields.io/badge/DSA_Challenge-1★-397a67?style=flat-square" /></a>
+  <a href="https://github.com/po0mpomm?tab=repositories"><img alt="All 31 Repos" src="https://img.shields.io/badge/View_All-31_Repos_↗-8c1d24?style=flat-square" /></a>
+</p>
 
 </details>
 
-<br/><br/>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/cross-end.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/light/cross-end.svg" />
-    <img alt="Get in touch" src="./assets/dark/cross-end.svg" width="100%" />
-  </picture>
-</div>
-
 <br/>
 
-<!-- ICONIC LUSION ELECTRIC BLUE CLOSING SECTION -->
-<div align="center">
-  <a href="mailto:anvayaarsha2003@gmail.com">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/cta-blue.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/light/cta-blue.svg" />
-      <img alt="Let's work together — anvayaarsha2003@gmail.com" src="./assets/dark/cta-blue.svg" width="100%" />
-    </picture>
-  </a>
-</div>
-
-<br/>
-
+<!-- ══════════════════════════════════════════════════════════════════════ -->
+<!-- FOOTER                                                                 -->
+<!-- ══════════════════════════════════════════════════════════════════════ -->
 <div align="center">
   <a href="#top">
     <picture>
@@ -219,15 +229,12 @@
       <img alt="Back to top" src="./assets/dark/footer.svg" width="100%" />
     </picture>
   </a>
-</div>
-
-<p align="center">
   <sub>
-    <a href="https://github.com/po0mpomm">GitHub</a> &nbsp;&nbsp;·&nbsp;&nbsp;
-    <a href="https://www.linkedin.com/in/anvaya-arsha/">LinkedIn</a> &nbsp;&nbsp;·&nbsp;&nbsp;
-    <a href="https://www.behance.net/anvayaarsha1">Behance</a> &nbsp;&nbsp;·&nbsp;&nbsp;
-    <a href="https://portfolio-one-sigma-usqf944nac.vercel.app/">Portfolio</a> &nbsp;&nbsp;·&nbsp;&nbsp;
-    <a href="https://neetcode.io/practice?subpage=practice">NeetCode</a> &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="https://github.com/po0mpomm">GitHub</a> &nbsp;·&nbsp;
+    <a href="https://www.linkedin.com/in/anvaya-arsha/">LinkedIn</a> &nbsp;·&nbsp;
+    <a href="https://www.behance.net/anvayaarsha1">Behance</a> &nbsp;·&nbsp;
+    <a href="https://portfolio-one-sigma-usqf944nac.vercel.app/">Portfolio</a> &nbsp;·&nbsp;
+    <a href="https://neetcode.io/practice?subpage=practice">NeetCode</a> &nbsp;·&nbsp;
     <a href="https://github.com/po0mpomm/RESUME">Resume</a>
   </sub>
-</p>
+</div>

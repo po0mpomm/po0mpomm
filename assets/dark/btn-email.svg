@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 56" width="192" height="56" role="img" aria-label="EMAIL">
+<title>EMAIL</title>
+
+
+    <rect x="6" y="6" width="184" height="48" rx="14" fill="#050507"/><rect x="2" y="2" width="184" height="48" rx="14" fill="#f0c14b" stroke="#161618" stroke-width="1.6"/>
+    <g transform="translate(27,26)" stroke="#141416" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="-7" y="-5" width="14" height="10" rx="2"/><polyline points="-7,-4.5 0,0.6 7,-4.5"/></g>
+    <text x="48" y="24" font-family="'Segoe UI', 'Helvetica Neue', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="13.2" font-weight="800" fill="#141416" letter-spacing="0.4">EMAIL</text>
+    <text x="48" y="39" font-family="'IBM Plex Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="8.8" fill="#141416" opacity="0.78">say hello</text>
+    <text x="174" y="27" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', -apple-system, BlinkMacSystemFont, Arial, sans-serif" font-size="13" font-weight="800" fill="#141416">↗</text>
+    
+</svg>
