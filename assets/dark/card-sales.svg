@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 272" width="590" height="272" role="img" aria-label="AI Sales Team — Autonomous Multi-Agent Outbound Intelligence Engine">
+<title>AI Sales Team — Autonomous Multi-Agent Outbound Intelligence Engine</title>
+<defs>
+
+    <linearGradient id="cBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f1629"/>
+      <stop offset="100%" stop-color="#0c1220"/>
+    </linearGradient>
+    <linearGradient id="cRail" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a78bfa"/>
+      <stop offset="65%" stop-color="#fb7185"/>
+      <stop offset="100%" stop-color="#fb7185" stop-opacity="0.1"/>
+    </linearGradient>
+    <radialGradient id="cGlow" cx="92%" cy="18%" r="48%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="cClip"><rect x="1.5" y="1.5" width="587" height="269" rx="18"/></clipPath>
+    
+</defs>
+<style>
+    @keyframes dflow { to { stroke-dashoffset: -12; } }
+    @keyframes pls { 0%,100% { opacity: 1; } 50% { opacity: 0.4; } }
+    @keyframes eqPulse { 0%,100% { transform: scaleY(1); } 50% { transform: scaleY(0.45); } }
+    @keyframes ecgDraw { 0% { stroke-dashoffset: 140; } 70%,100% { stroke-dashoffset: 0; } }
+    .dash { animation: dflow 1.4s linear infinite; }
+    .pl { animation: pls 2.2s ease-in-out infinite; }
+    .ecg { animation: ecgDraw 3.2s ease-in-out infinite; }
+    .eq0 { animation: eqPulse 1.3s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .eq1 { animation: eqPulse 1.1s ease-in-out infinite 0.2s; transform-box: fill-box; transform-origin: center; }
+    .eq2 { animation: eqPulse 1.5s ease-in-out infinite 0.4s; transform-box: fill-box; transform-origin: center; }
+    .eq3 { animation: eqPulse 1.2s ease-in-out infinite 0.1s; transform-box: fill-box; transform-origin: center; }
+    .bar0 { animation: eqPulse 2.4s ease-in-out infinite; transform-box: fill-box; transform-origin: bottom; }
+    .bar1 { animation: eqPulse 2.0s ease-in-out infinite 0.3s; transform-box: fill-box; transform-origin: bottom; }
+    .bar2 { animation: eqPulse 2.6s ease-in-out infinite 0.6s; transform-box: fill-box; transform-origin: bottom; }
+    .bar3 { animation: eqPulse 2.2s ease-in-out infinite 0.2s; transform-box: fill-box; transform-origin: bottom; }
+    .bar4 { animation: eqPulse 2.5s ease-in-out infinite 0.5s; transform-box: fill-box; transform-origin: bottom; }
+    </style>
+
+    <g clip-path="url(#cClip)">
+      <rect x="0" y="0" width="590" height="272" fill="url(#cBg)"/>
+      <rect x="0" y="0" width="590" height="272" fill="url(#cGlow)"/>
+      <rect x="0" y="0" width="590" height="3.5" fill="url(#cRail)"/>
+      <rect x="26" y="22" width="190" height="24" rx="12" fill="#24194a" stroke="#a78bfa" stroke-width="1" stroke-opacity="0.55"/>
+      <circle cx="38" cy="34" r="3" fill="#a78bfa" class="pl"/>
+      <text x="48" y="37.5" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.2" font-weight="700" fill="#a78bfa" letter-spacing="0.8">CLAUDE CODE + SKILLS · 2026</text>
+      <text x="564" y="38" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="600" fill="#a8b5c9" letter-spacing="0.5">VIEW REPO ↗</text>
+      <g transform="translate(482,60)"><rect x="0" y="22" width="10" height="26" rx="3" fill="#a78bfa" opacity="0.72" class="bar0"/><rect x="16" y="8" width="10" height="40" rx="3" fill="#fb7185" opacity="0.72" class="bar1"/><rect x="32" y="18" width="10" height="30" rx="3" fill="#a78bfa" opacity="0.72" class="bar2"/><rect x="48" y="4" width="10" height="44" rx="3" fill="#fb7185" opacity="0.72" class="bar3"/><rect x="64" y="14" width="10" height="34" rx="3" fill="#a78bfa" opacity="0.72" class="bar4"/><line x1="-4" y1="48" x2="80" y2="48" stroke="#2d3f66" stroke-width="1" opacity="0.5"/></g>
+      <text x="26" y="84" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="25" font-weight="800" fill="#f8fafc" letter-spacing="-0.4">AI Sales Team</text>
+      <text x="26" y="106" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.6" font-weight="600" fill="#fb7185">Autonomous Multi-Agent Outbound Intelligence Engine</text>
+      <text x="26" y="135" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.0" fill="#a8b5c9">Orchestrates 5 parallel research subagents inside Claude Code</text>
+      <text x="26" y="155" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.0" fill="#a8b5c9">CLI with BANT + MEDDIC prospect scoring and outreach drafting.</text>
+      <rect x="26" y="172" width="128" height="26" rx="7" fill="#24194a" stroke="#a78bfa" stroke-width="0.9" stroke-opacity="0.5"/><text x="90" y="188.5" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.9" font-weight="700" fill="#a78bfa">5 Parallel Agents</text><rect x="161" y="172" width="102" height="26" rx="7" fill="#24194a" stroke="#a78bfa" stroke-width="0.9" stroke-opacity="0.5"/><text x="212" y="188.5" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.9" font-weight="700" fill="#a78bfa">14 CLI Skills</text><rect x="270" y="172" width="102" height="26" rx="7" fill="#24194a" stroke="#a78bfa" stroke-width="0.9" stroke-opacity="0.5"/><text x="321" y="188.5" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.9" font-weight="700" fill="#a78bfa">BANT + MEDDIC</text>
+      <line x1="26" y1="211" x2="564" y2="211" stroke="#1e2a45" stroke-width="1"/>
+      <rect x="26" y="224" width="86" height="24" rx="6" fill="#16213a" stroke="#2d3f66" stroke-width="0.9"/><text x="69" y="239.5" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#a8b5c9">Claude Code</text><rect x="119" y="224" width="55" height="24" rx="6" fill="#16213a" stroke="#2d3f66" stroke-width="0.9"/><text x="146" y="239.5" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#a8b5c9">Skills</text><rect x="180" y="224" width="36" height="24" rx="6" fill="#16213a" stroke="#2d3f66" stroke-width="0.9"/><text x="199" y="239.5" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#a8b5c9">CLI</text>
+      <circle cx="516" cy="236" r="4" fill="#a78bfa"/>
+      <text x="564" y="239.5" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#a8b5c9">Python</text>
+    </g>
+    <rect x="1.5" y="1.5" width="587" height="269" rx="18" fill="none" stroke="#2d3f66" stroke-width="1.3"/>
+    
+</svg>

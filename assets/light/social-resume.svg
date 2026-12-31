@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 194 86" width="194" height="86" role="img" aria-label="Connect via Resume">
+<title>Connect via Resume</title>
+<defs>
+
+    <linearGradient id="sSheen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="sClip"><rect x="1.5" y="1.5" width="191" height="83" rx="14"/></clipPath>
+    
+</defs>
+
+
+    <g clip-path="url(#sClip)">
+      <rect x="1.5" y="1.5" width="191" height="83" fill="#ffffff"/>
+      <rect x="1.5" y="1.5" width="191" height="83" fill="url(#sSheen)"/>
+      <rect x="1.5" y="1.5" width="191" height="3.5" fill="#0284c7"/>
+    </g>
+    <rect x="1.5" y="1.5" width="191" height="83" rx="14" fill="none" stroke="#0284c7" stroke-width="1.3" stroke-opacity="0.58"/>
+    <rect x="13" y="22" width="40" height="40" rx="11" fill="#e0f2fe" stroke="#0284c7" stroke-width="1" stroke-opacity="0.5"/>
+    <g transform="translate(33,42)" stroke="#0284c7" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M -5.5 -7.5 H 2.2 L 6 -3.8 V 7.5 H -5.5 Z"/><polyline points="2.2,-7.5 2.2,-3.8 6,-3.8"/><line x1="-3" y1="0" x2="3.2" y2="0"/><line x1="-3" y1="3.4" x2="2" y2="3.4"/></g>
+    <text x="62" y="30" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.0" font-weight="700" fill="#0284c7" letter-spacing="0.8">CV / PDF</text>
+    <text x="62" y="49" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="800" fill="#0f172a">Resume</text>
+    <text x="62" y="65" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.6" fill="#64748b">RESUME repo</text>
+    <text x="182" y="26" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#0284c7">↗</text>
+    
+</svg>

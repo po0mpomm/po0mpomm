@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 56" width="1200" height="56" role="img" aria-label="Section 02: FEATURED SYSTEMS">
+<title>Section 02: FEATURED SYSTEMS</title>
+<defs>
+
+    <linearGradient id="secLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6d28d9" stop-opacity="0.85"/>
+      <stop offset="60%" stop-color="#cbd5e1" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#e2e8f0" stop-opacity="0.15"/>
+    </linearGradient>
+    
+</defs>
+
+
+    <rect x="4" y="10" width="44" height="36" rx="10" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.2" stroke-opacity="0.6"/>
+    <text x="26" y="33" text-anchor="middle" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#6d28d9" letter-spacing="0.5">02</text>
+    <text x="64" y="35" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="800" fill="#0f172a" letter-spacing="0.5">FEATURED SYSTEMS</text>
+    <line x1="317" y1="28" x2="1043" y2="28" stroke="url(#secLine)" stroke-width="1.5"/>
+    <rect x="1059" y="14" width="137" height="28" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+    <circle cx="1072" cy="28" r="2.8" fill="#6d28d9"/>
+    <text x="1081" y="31.5" font-family="'Cascadia Code', 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="600" fill="#475569" letter-spacing="0.8">6 FLAGSHIP BUILDS</text>
+    
+</svg>
