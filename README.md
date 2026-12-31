@@ -91,7 +91,7 @@
 <br/>
 
 <details>
-<summary>Full role details, outcomes &amp; education</summary>
+<summary>Full role details &amp; outcomes</summary>
 <br/>
 
 - **xCroTek IT Solutions B.V.** — *Full Stack Agentic AI Engineer* (`Oct 2026 – Present · Hybrid`)  
@@ -105,18 +105,22 @@
 
 </details>
 
-<br/>
+<br/><br/>
 
-**Education &amp; Recognition**
-
-- **Vellore Institute of Technology (VIT)**, 2022–2026 — B.Tech in Computer Science &amp; Engineering *(Specialization in Health Informatics)* · CGPA `7.7 / 10`
-- **Summer of Bitcoin 2025/2026** — Advanced to the **Proposal Round** for research, problem-solving, and open-source contributions
-- **Head of Design, VITronix Club** — Directed UI/UX initiatives, led a team of 6 designers, and shipped event digital assets
-- **Core Member, Sports Club** — Organized 5+ tournaments for 200+ participants end-to-end
+<!-- EDUCATION & RECOGNITION — Lusion asymmetric Bento strip -->
+<div align="center">
+  <a href="https://github.com/po0mpomm/sv2-ui">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/edu-bento.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/light/edu-bento.svg" />
+      <img alt="Education &amp; Recognition — VIT Vellore (B.Tech CSE Health Informatics, 7.7/10 CGPA), Summer of Bitcoin '25/'26 Proposal Round, Head of Design VITronix Club, Core Member Sports Club" src="./assets/dark/edu-bento.svg" width="100%" />
+    </picture>
+  </a>
+</div>
 
 <br/><br/>
 
-<!-- CAPABILITIES — quiet editorial monograph covering every verified skill -->
+<!-- CAPABILITIES — 2x2 Lusion checkerboard Bento with architectural schematics & pill matrices -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/skills-header.svg" />
@@ -125,12 +129,29 @@
   </picture>
 </div>
 
-| Discipline | Stack &amp; Capabilities |
-| :--- | :--- |
-| **AI / ML &amp; Data Science** | Generative AI · Retrieval-Augmented Generation (RAG) · Natural Language Processing (NLP) · Supervised Learning · Feature Engineering · Data Analysis · Transformer Architecture · Deep Learning · PyTorch · TensorFlow · Scikit-learn · Pandas · NumPy |
-| **LLMs &amp; Retrieval** | LangChain · LLMs · Vector DB · FAISS · DuckDB · BM25 + RRF · Cohere Rerank (`rerank-english-v3.0`) · Sentence-Transformers (`all-MiniLM-L6-v2`) · LLaMA 3.1 · Groq · Gemini API · LegalBERT · Prompt Engineering · Evaluation Harnesses |
-| **Agentic AI &amp; Automation** | LangGraph · Agno AgentOS · MCP · Claude Code · Skills · Tool Calling · Multi-Agent Orchestration · Human-in-the-Loop Flows · AI Workflow Automation · n8n · Brevo API · HubSpot CRM · Postgres Atomic Queues |
-| **Web, Mobile, Cloud &amp; Tools** | Python · TypeScript · JavaScript · SQL · React.js · Next.js · React Native (WatermelonDB) · Three.js / WebGL · GSAP · Django · FastAPI · Node.js · Streamlit · PostgreSQL · Supabase · MongoDB · Prisma · Docker · AWS · Git · Postman |
+<br/>
+
+<p align="center">
+  <a href="https://github.com/po0mpomm/Disease-Prediction-model"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/cap-ml.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/light/cap-ml.svg" /><img alt="AI / ML &amp; Data Science — PyTorch, TensorFlow, Transformers, Generative AI, RAG, NLP, Deep Learning, Supervised Learning, Feature Engineering, Data Analysis, Scikit-learn, Pandas, NumPy" src="./assets/dark/cap-ml.svg" width="49%" /></picture></a>
+  <a href="https://baby-bloom-seven.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/cap-llm.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/light/cap-llm.svg" /><img alt="LLMs &amp; Retrieval — LangChain, FAISS, DuckDB, Cohere Rerank v3, all-MiniLM-L6-v2, BM25 + RRF, LLMs, Vector DB, LLaMA 3.1, Groq, Gemini API, LegalBERT, Prompt Engineering, Eval Harnesses" src="./assets/dark/cap-llm.svg" width="49%" /></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/po0mpomm/Lodestar-multi-agent-AI-system"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/cap-agent.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/light/cap-agent.svg" /><img alt="Agentic AI &amp; Automation — LangGraph, Agno AgentOS, MCP, Claude Code, n8n, Tool Calling, Multi-Agent Orchestration, HITL Flows, Skills, AI Workflow Automation, Brevo API, HubSpot CRM, Postgres Queues" src="./assets/dark/cap-agent.svg" width="49%" /></picture></a>
+  <a href="https://lilens.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/cap-stack.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/light/cap-stack.svg" /><img alt="Full-Stack &amp; Cloud — Python, TypeScript, React.js, Next.js, FastAPI, Docker, JavaScript, SQL, React Native, WatermelonDB, Three.js, GSAP, Django, Node.js, Streamlit, PostgreSQL, Supabase, MongoDB, Prisma, AWS, Git, Postman" src="./assets/dark/cap-stack.svg" width="49%" /></picture></a>
+</p>
+
+<br/>
+
+<div align="center">
+  <a href="https://github.com/po0mpomm">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/telemetry-bar.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/light/telemetry-bar.svg" />
+      <img alt="Engineering Telemetry — 31 public repositories, 4 industry roles, 576 contributions in 12 months, 10-day longest streak" src="./assets/dark/telemetry-bar.svg" width="100%" />
+    </picture>
+  </a>
+</div>
 
 <br/>
 

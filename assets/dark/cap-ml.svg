@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 588 340" width="588" height="340" role="img" aria-label="AI / ML &amp; Data — Verified Capabilities">
+<title>AI / ML &amp; Data — Verified Capabilities</title>
+
+  <rect x="0.5" y="0.5" width="587" height="339" rx="24" fill="#0b0f17" stroke="#232a3a" stroke-width="1"/>
+  <g stroke="#3f475c" stroke-width="1.2" stroke-linecap="square" opacity="0.45"><line x1="558.2" y1="24.0" x2="565.8" y2="24.0"/><line x1="562.0" y1="20.2" x2="562.0" y2="27.8"/></g>
+
+  <text x="28" y="34" font-family="'IBM Plex Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="9.8" font-weight="500" fill="#5c76ff" letter-spacing="1.5">01  /  AI, ML &amp; DATA SCIENCE</text>
+  <text x="546" y="34" text-anchor="end" font-family="'IBM Plex Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="9.0" font-weight="500" fill="#8e93a4" letter-spacing="1.1">DISEASE ML ↗</text>
+
+  <text x="27" y="75" font-family="'Helvetica Neue', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="35" font-weight="400" fill="#f0f1fa" letter-spacing="-1.3">AI / ML &amp; Data</text>
+
+  
+  <rect x="28" y="92" width="532" height="88" rx="14" fill="#070a10" stroke="#1d2433" stroke-width="1"/>
+  <text x="46" y="108" font-family="'IBM Plex Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="8.2" fill="#586075" letter-spacing="1.2">TOPOLOGY</text>
+  <line x1="72" y1="112" x2="146" y2="106" stroke="#2a3348" stroke-width="0.9" opacity="0.45"/><line x1="72" y1="112" x2="146" y2="126" stroke="#2a3348" stroke-width="0.9" opacity="0.45"/><line x1="72" y1="112" x2="146" y2="148" stroke="#2a3348" stroke-width="0.9" opacity="0.45"/><line x1="72" y1="112" x2="146" y2="168" stroke="#2a3348" stroke-width="0.9" opacity="0.45"/><line x1="72" y1="137" x2="146" y2="106" stroke="#2a3348" stroke-width="0.9" opacity="0.45"/><line x1="72" y1="137" x2="146" y2="126" stroke="#5c76ff" stroke-width="1.7" opacity="0.95"/><line x1="72" y1="137" x2="146" y2="148" stroke="#2a3348" stroke-width="0.9" opacity="0.45"/><line x1="72" y1="137" x2="146" y2="168" stroke="#2a3348" stroke-width="0.9" opacity="0.45"/><line x1="72" y1="162" x2="146" y2="106" stroke="#2a3348" stroke-width="0.9" opacity="0.45"/><line x1="72" y1="162" x2="146" y2="126" stroke="#2a3348" stroke-width="0.9" opacity="0.45"/><line x1="72" y1="162" x2="146" y2="148" stroke="#2a3348" stroke-width="0.9" opacity="0.45"/><line x1="72" y1="162" x2="146" y2="168" stroke="#2a3348" stroke-width="0.9" opacity="0.45"/><line x1="146" y1="106" x2="220" y2="118" stroke="#2a3348" stroke-width="0.9" opacity="0.45"/><line x1="146" y1="106" x2="220" y2="156" stroke="#2a3348" stroke-width="0.9" opacity="0.45"/><line x1="146" y1="126" x2="220" y2="118" stroke="#5c76ff" stroke-width="1.7" opacity="0.95"/><line x1="146" y1="126" x2="220" y2="156" stroke="#2a3348" stroke-width="0.9" opacity="0.45"/><line x1="146" y1="148" x2="220" y2="118" stroke="#2a3348" stroke-width="0.9" opacity="0.45"/><line x1="146" y1="148" x2="220" y2="156" stroke="#2a3348" stroke-width="0.9" opacity="0.45"/><line x1="146" y1="168" x2="220" y2="118" stroke="#2a3348" stroke-width="0.9" opacity="0.45"/><line x1="146" y1="168" x2="220" y2="156" stroke="#2a3348" stroke-width="0.9" opacity="0.45"/><line x1="220" y1="118" x2="280" y2="137" stroke="#5c76ff" stroke-width="1.7" opacity="0.95"/><line x1="220" y1="156" x2="280" y2="137" stroke="#2a3348" stroke-width="0.9" opacity="0.45"/>
+  <circle cx="72" cy="112" r="4.6" fill="#111723" stroke="#2a3348" stroke-width="1.3"/><circle cx="72" cy="137" r="4.6" fill="#111723" stroke="#2a3348" stroke-width="1.3"/><circle cx="72" cy="162" r="4.6" fill="#111723" stroke="#2a3348" stroke-width="1.3"/><circle cx="146" cy="106" r="4.6" fill="#111723" stroke="#2a3348" stroke-width="1.3"/><circle cx="146" cy="126" r="4.6" fill="#111723" stroke="#5c76ff" stroke-width="1.3"/><circle cx="146" cy="148" r="4.6" fill="#111723" stroke="#2a3348" stroke-width="1.3"/><circle cx="146" cy="168" r="4.6" fill="#111723" stroke="#2a3348" stroke-width="1.3"/><circle cx="220" cy="118" r="4.6" fill="#111723" stroke="#2a3348" stroke-width="1.3"/><circle cx="220" cy="156" r="4.6" fill="#111723" stroke="#2a3348" stroke-width="1.3"/><circle cx="280" cy="137" r="6.2" fill="#1a2ffb" stroke="#5c76ff" stroke-width="1.3"/>
+  <circle cx="280.0" cy="137.0" r="6.7" fill="#ffffff" opacity="0.22"><animate attributeName="r" values="4.8;8.3;4.8" dur="2.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.30;0.05;0.30" dur="2.8s" repeatCount="indefinite"/></circle><circle cx="280.0" cy="137.0" r="3.2" fill="#ffffff"/>
+  <line x1="312" y1="106" x2="312" y2="166" stroke="#1d2433" stroke-width="1"/>
+  <text x="330" y="108" font-family="'IBM Plex Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="8.2" fill="#586075" letter-spacing="1.2">EVAL CURVE</text>
+  <text x="542" y="108" text-anchor="end" font-family="'IBM Plex Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="8.2" fill="#5c76ff" letter-spacing="1.0">CONVERGED</text>
+  <line x1="330" y1="154" x2="542" y2="154" stroke="#1d2433" stroke-width="1"/>
+  <line x1="330" y1="135" x2="542" y2="135" stroke="#1d2433" stroke-width="0.8" stroke-dasharray="3,4"/>
+  <path d="M 332 152 C 362 150, 376 126, 412 122 S 474 116, 538 114" fill="none" stroke="#5c76ff" stroke-width="2.0" stroke-linecap="round"/>
+  <circle cx="538" cy="114" r="3.4" fill="#5c76ff"/>
+  <text x="330" y="169" font-family="'IBM Plex Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="7.8" fill="#586075" letter-spacing="1.0">NLP  ·  TRANSFORMERS  ·  TABULAR ML</text>
+
+
+  <line x1="28" y1="197" x2="560" y2="197" stroke="#1d2433" stroke-width="1"/>
+  <g stroke="#3f475c" stroke-width="1.2" stroke-linecap="square" opacity="0.55"><line x1="24.8" y1="197.0" x2="31.2" y2="197.0"/><line x1="28.0" y1="193.8" x2="28.0" y2="200.2"/></g>
+  <g stroke="#3f475c" stroke-width="1.2" stroke-linecap="square" opacity="0.55"><line x1="556.8" y1="197.0" x2="563.2" y2="197.0"/><line x1="560.0" y1="193.8" x2="560.0" y2="200.2"/></g>
+
+  <rect x="28.0" y="212.0" width="74.3" height="26.0" rx="13.0" fill="#161d30" stroke="#33447a" stroke-width="1"/>
+  <circle cx="41.3" cy="225.0" r="2.6" fill="#EE4C2C"/>
+  <text x="49.0" y="228.9" font-family="'Helvetica Neue', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.1" font-weight="500" fill="#f0f1fa">PyTorch</text>
+  <rect x="108.8" y="212.0" width="93.0" height="26.0" rx="13.0" fill="#161d30" stroke="#33447a" stroke-width="1"/>
+  <circle cx="122.1" cy="225.0" r="2.6" fill="#FF6F00"/>
+  <text x="129.8" y="228.9" font-family="'Helvetica Neue', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.1" font-weight="500" fill="#f0f1fa">TensorFlow</text>
+  <rect x="208.3" y="212.0" width="100.2" height="26.0" rx="13.0" fill="#161d30" stroke="#33447a" stroke-width="1"/>
+  <circle cx="221.6" cy="225.0" r="2.6" fill="#5c76ff"/>
+  <text x="229.3" y="228.9" font-family="'Helvetica Neue', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.1" font-weight="500" fill="#f0f1fa">Transformers</text>
+  <rect x="315.0" y="212.0" width="89.8" height="26.0" rx="13.0" fill="#121722" stroke="#262e42" stroke-width="1"/>
+  <text x="325.5" y="228.9" font-family="'Helvetica Neue', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.1" font-weight="400" fill="#d7dcf0">Generative AI</text>
+  <rect x="411.4" y="212.0" width="53.8" height="26.0" rx="13.0" fill="#161d30" stroke="#33447a" stroke-width="1"/>
+  <circle cx="424.7" cy="225.0" r="2.6" fill="#1FC7B2"/>
+  <text x="432.4" y="228.9" font-family="'Helvetica Neue', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.1" font-weight="500" fill="#f0f1fa">RAG</text>
+  <rect x="471.7" y="212.0" width="43.3" height="26.0" rx="13.0" fill="#121722" stroke="#262e42" stroke-width="1"/>
+  <text x="482.2" y="228.9" font-family="'Helvetica Neue', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.1" font-weight="400" fill="#d7dcf0">NLP</text>
+  <rect x="28.0" y="246.0" width="94.5" height="26.0" rx="13.0" fill="#121722" stroke="#262e42" stroke-width="1"/>
+  <text x="38.5" y="262.9" font-family="'Helvetica Neue', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.1" font-weight="400" fill="#d7dcf0">Deep Learning</text>
+  <rect x="129.0" y="246.0" width="125.8" height="26.0" rx="13.0" fill="#121722" stroke="#262e42" stroke-width="1"/>
+  <text x="139.5" y="262.9" font-family="'Helvetica Neue', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.1" font-weight="400" fill="#d7dcf0">Supervised Learning</text>
+  <rect x="261.3" y="246.0" width="123.8" height="26.0" rx="13.0" fill="#121722" stroke="#262e42" stroke-width="1"/>
+  <text x="271.8" y="262.9" font-family="'Helvetica Neue', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.1" font-weight="400" fill="#d7dcf0">Feature Engineering</text>
+  <rect x="391.6" y="246.0" width="91.8" height="26.0" rx="13.0" fill="#121722" stroke="#262e42" stroke-width="1"/>
+  <text x="402.1" y="262.9" font-family="'Helvetica Neue', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.1" font-weight="400" fill="#d7dcf0">Data Analysis</text>
+  <rect x="28.0" y="280.0" width="90.9" height="26.0" rx="13.0" fill="#161d30" stroke="#33447a" stroke-width="1"/>
+  <circle cx="41.3" cy="293.0" r="2.6" fill="#F7931E"/>
+  <text x="49.0" y="296.9" font-family="'Helvetica Neue', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.1" font-weight="500" fill="#f0f1fa">Scikit-learn</text>
+  <rect x="125.4" y="280.0" width="58.4" height="26.0" rx="13.0" fill="#121722" stroke="#262e42" stroke-width="1"/>
+  <text x="135.9" y="296.9" font-family="'Helvetica Neue', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.1" font-weight="400" fill="#d7dcf0">Pandas</text>
+  <rect x="190.3" y="280.0" width="57.2" height="26.0" rx="13.0" fill="#121722" stroke="#262e42" stroke-width="1"/>
+  <text x="200.8" y="296.9" font-family="'Helvetica Neue', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="11.1" font-weight="400" fill="#d7dcf0">NumPy</text>
+
+</svg>

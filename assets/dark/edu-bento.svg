@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 248" width="1200" height="248" role="img" aria-label="Education &amp; Recognition — VIT Vellore, Summer of Bitcoin, VITronix Club, Sports Club">
+<title>Education &amp; Recognition — VIT Vellore, Summer of Bitcoin, VITronix Club, Sports Club</title>
+
+  <!-- Eyebrow registration strip -->
+  <text x="4" y="18" font-family="'IBM Plex Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="10.5" font-weight="500" fill="#8e93a4" letter-spacing="1.6">EDUCATION &amp; RECOGNITION</text>
+  <line x1="218" y1="14" x2="870" y2="14" stroke="#252a36" stroke-width="1"/>
+  <g stroke="#4b5368" stroke-width="1.2" stroke-linecap="square" opacity="0.7"><line x1="540.0" y1="14.0" x2="548.0" y2="14.0"/><line x1="544.0" y1="10.0" x2="544.0" y2="18.0"/></g>
+  <text x="1196" y="18" text-anchor="end" font-family="'IBM Plex Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="10.5" font-weight="500" fill="#8e93a4" letter-spacing="1.5">VIT VELLORE  ·  OSS  ·  LEADERSHIP</text>
+
+  <!-- LEFT: Monumental Academic Card -->
+  <rect x="0.5" y="36.5" width="639" height="209" rx="22" fill="#0b0f17" stroke="#232a3a" stroke-width="1"/>
+  <g stroke="#3f475c" stroke-width="1.2" stroke-linecap="square" opacity="0.55"><line x1="19.8" y1="60.0" x2="28.2" y2="60.0"/><line x1="24.0" y1="55.8" x2="24.0" y2="64.2"/></g>
+  <g stroke="#3f475c" stroke-width="1.2" stroke-linecap="square" opacity="0.55"><line x1="611.8" y1="60.0" x2="620.2" y2="60.0"/><line x1="616.0" y1="55.8" x2="616.0" y2="64.2"/></g>
+
+  <text x="44" y="64" font-family="'IBM Plex Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="10.5" font-weight="500" fill="#5c76ff" letter-spacing="1.6">01  /  ACADEMIC</text>
+  <rect x="488" y="47" width="110" height="24" rx="12" fill="#121722" stroke="#262e42" stroke-width="1"/>
+  <text x="543" y="63" text-anchor="middle" font-family="'IBM Plex Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="10" font-weight="500" fill="#8e93a4" letter-spacing="1.1">2022 — 2026</text>
+
+  <text x="30" y="114" font-family="'Helvetica Neue', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="40" font-weight="400" fill="#f0f1fa" letter-spacing="-1.5">VIT Vellore</text>
+  <text x="32" y="142" font-family="'Helvetica Neue', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="400" fill="#8e93a4">B.Tech · Computer Science &amp; Engineering (Health Informatics)</text>
+
+  <line x1="30" y1="164" x2="610" y2="164" stroke="#1d2433" stroke-width="1"/>
+
+  <text x="30" y="212" font-family="'Helvetica Neue', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="42" font-weight="400" fill="#f0f1fa" letter-spacing="-1.6">7.7</text>
+  <text x="102" y="198" font-family="'IBM Plex Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="10.5" font-weight="500" fill="#8e93a4" letter-spacing="1.2">/ 10.0 CGPA</text>
+  <text x="102" y="213" font-family="'IBM Plex Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="9.5" fill="#586075" letter-spacing="1.0">VELLORE INSTITUTE OF TECHNOLOGY</text>
+
+  <rect x="356.0" y="185" width="21" height="14" rx="3.5" fill="#1a2ffb"/><rect x="381.5" y="185" width="21" height="14" rx="3.5" fill="#1a2ffb"/><rect x="407.0" y="185" width="21" height="14" rx="3.5" fill="#1a2ffb"/><rect x="432.5" y="185" width="21" height="14" rx="3.5" fill="#1a2ffb"/><rect x="458.0" y="185" width="21" height="14" rx="3.5" fill="#1a2ffb"/><rect x="483.5" y="185" width="21" height="14" rx="3.5" fill="#1a2ffb"/><rect x="509.0" y="185" width="21" height="14" rx="3.5" fill="#1a2ffb"/><rect x="534.5" y="185" width="21" height="14" rx="3.5" fill="#1a2130"/><rect x="534.5" y="185" width="14.7" height="14" rx="3.5" fill="#5c76ff"/><rect x="560.0" y="185" width="21" height="14" rx="3.5" fill="#1a2130"/><rect x="585.5" y="185" width="21" height="14" rx="3.5" fill="#1a2130"/>
+  <text x="608" y="218" text-anchor="end" font-family="'IBM Plex Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="9" fill="#586075" letter-spacing="1.1">77% INDEX</text>
+
+  <!-- RIGHT TOP: Electric Blue Signature Recognition Card -->
+  <rect x="656" y="36" width="544" height="101" rx="22" fill="#1a2ffb"/>
+  <g stroke="#ffffff" stroke-width="1.2" stroke-linecap="square" opacity="0.35"><line x1="676.0" y1="58.0" x2="684.0" y2="58.0"/><line x1="680.0" y1="54.0" x2="680.0" y2="62.0"/></g>
+  <g stroke="#ffffff" stroke-width="1.2" stroke-linecap="square" opacity="0.35"><line x1="1172.0" y1="114.0" x2="1180.0" y2="114.0"/><line x1="1176.0" y1="110.0" x2="1176.0" y2="118.0"/></g>
+  <text x="702" y="62" font-family="'IBM Plex Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="10" font-weight="500" fill="#dbe0ff" letter-spacing="1.8">02  /  GLOBAL OPEN-SOURCE SELECTION</text>
+  <text x="1172" y="66" text-anchor="end" font-family="'Helvetica Neue', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="400" fill="#ffffff">↗</text>
+  <text x="682" y="98" font-family="'Helvetica Neue', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="27" font-weight="400" fill="#ffffff" letter-spacing="-0.8">Summer of Bitcoin '25 / '26</text>
+  <text x="683" y="119" font-family="'IBM Plex Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="10" font-weight="500" fill="#dbe0ff" letter-spacing="1.3">PROPOSAL ROUND  ·  RESEARCH &amp; SV2-UI CONTRIBUTIONS</text>
+
+  <!-- RIGHT BOTTOM LEFT: Head of Design -->
+  <rect x="656.5" y="151.5" width="263" height="94" rx="22" fill="#0b0f17" stroke="#232a3a" stroke-width="1"/>
+  <text x="680" y="177" font-family="'IBM Plex Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="9.5" font-weight="500" fill="#8e93a4" letter-spacing="1.4">03  /  HEAD OF DESIGN</text>
+  <text x="680" y="206" font-family="'Helvetica Neue', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="19.5" font-weight="400" fill="#f0f1fa" letter-spacing="-0.4">VITronix Club</text>
+  <text x="680" y="226" font-family="'IBM Plex Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="9" fill="#586075" letter-spacing="0.9">UI/UX &amp; EVENT SYSTEMS</text>
+  <text x="900" y="214" text-anchor="end" font-family="'Helvetica Neue', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="30" font-weight="400" fill="#5c76ff" letter-spacing="-1.0">06</text>
+  <text x="900" y="228" text-anchor="end" font-family="'IBM Plex Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="8.2" fill="#586075" letter-spacing="0.8">LED</text>
+
+  <!-- RIGHT BOTTOM RIGHT: Core Member Sports Club -->
+  <rect x="936.5" y="151.5" width="263" height="94" rx="22" fill="#0b0f17" stroke="#232a3a" stroke-width="1"/>
+  <text x="960" y="177" font-family="'IBM Plex Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="9.5" font-weight="500" fill="#8e93a4" letter-spacing="1.4">04  /  CORE MEMBER</text>
+  <text x="960" y="206" font-family="'Helvetica Neue', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="19.5" font-weight="400" fill="#f0f1fa" letter-spacing="-0.4">Sports Club</text>
+  <text x="960" y="226" font-family="'IBM Plex Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="9" fill="#586075" letter-spacing="0.9">5+ TOURNAMENTS RUN</text>
+  <text x="1180" y="214" text-anchor="end" font-family="'Helvetica Neue', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="27" font-weight="400" fill="#5c76ff" letter-spacing="-1.0">200+</text>
+  <text x="1180" y="228" text-anchor="end" font-family="'IBM Plex Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="8.2" fill="#586075" letter-spacing="0.8">PLAYERS</text>
+
+</svg>
