@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 382" width="1200" height="382" role="img" aria-label="Capabilities — AI/ML &amp; Data, LLMs &amp; Retrieval, Agentic AI, Full-Stack &amp; Cloud">
+<title>Capabilities — AI/ML &amp; Data, LLMs &amp; Retrieval, Agentic AI, Full-Stack &amp; Cloud</title>
+<line x1="4.0" y1="10" x2="274.0" y2="10" stroke="#232836" stroke-width="1"/>
+  <rect x="4.0" y="9" width="32" height="2" fill="#5c76ff"/>
+  <text x="4.0" y="46" font-family="'Helvetica Neue', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="23.5" font-weight="400" fill="#f0f1fa" letter-spacing="-0.6">AI / ML &amp; Data</text>
+  <text x="4.0" y="68" font-family="'IBM Plex Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="9.8" font-weight="500" fill="#5c6377" letter-spacing="1.0">MODELING &amp; INTELLIGENCE</text>
+  <text x="4.0" y="112" font-family="'Helvetica Neue', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="500" fill="#f0f1fa" letter-spacing="-0.1">PyTorch  ·  TensorFlow</text>
+  <text x="4.0" y="142" font-family="'Helvetica Neue', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="500" fill="#f0f1fa" letter-spacing="-0.1">Transformers</text>
+  <text x="4.0" y="172" font-family="'Helvetica Neue', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="400" fill="#c2c7d8" letter-spacing="-0.1">Generative AI  ·  RAG</text>
+  <text x="4.0" y="202" font-family="'Helvetica Neue', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="400" fill="#c2c7d8" letter-spacing="-0.1">NLP  ·  Deep Learning</text>
+  <text x="4.0" y="232" font-family="'Helvetica Neue', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="400" fill="#c2c7d8" letter-spacing="-0.1">Supervised Learning</text>
+  <text x="4.0" y="262" font-family="'Helvetica Neue', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="400" fill="#c2c7d8" letter-spacing="-0.1">Feature Engineering</text>
+  <text x="4.0" y="292" font-family="'Helvetica Neue', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="400" fill="#c2c7d8" letter-spacing="-0.1">Scikit-learn  ·  Pandas</text>
+  <text x="4.0" y="322" font-family="'Helvetica Neue', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="400" fill="#c2c7d8" letter-spacing="-0.1">NumPy  ·  Data Analysis</text>
+  <line x1="312.6" y1="10" x2="582.6" y2="10" stroke="#232836" stroke-width="1"/>
+  <rect x="312.6" y="9" width="32" height="2" fill="#5c76ff"/>
+  <text x="312.6" y="46" font-family="'Helvetica Neue', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="23.5" font-weight="400" fill="#f0f1fa" letter-spacing="-0.6">LLMs &amp; Retrieval</text>
+  <text x="312.6" y="68" font-family="'IBM Plex Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="9.8" font-weight="500" fill="#5c6377" letter-spacing="1.0">SEARCH, CONTEXT &amp; EVALS</text>
+  <text x="312.6" y="112" font-family="'Helvetica Neue', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="500" fill="#f0f1fa" letter-spacing="-0.1">LangChain  ·  Vector DB</text>
+  <text x="312.6" y="142" font-family="'Helvetica Neue', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="500" fill="#f0f1fa" letter-spacing="-0.1">FAISS  ·  DuckDB</text>
+  <text x="312.6" y="172" font-family="'Helvetica Neue', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="400" fill="#c2c7d8" letter-spacing="-0.1">BM25 + RRF Fusion</text>
+  <text x="312.6" y="202" font-family="'Helvetica Neue', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="400" fill="#c2c7d8" letter-spacing="-0.1">Cohere Rerank v3.0</text>
+  <text x="312.6" y="232" font-family="'Helvetica Neue', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="400" fill="#c2c7d8" letter-spacing="-0.1">all-MiniLM-L6-v2</text>
+  <text x="312.6" y="262" font-family="'Helvetica Neue', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="400" fill="#c2c7d8" letter-spacing="-0.1">LLaMA 3.1  ·  Groq</text>
+  <text x="312.6" y="292" font-family="'Helvetica Neue', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="400" fill="#c2c7d8" letter-spacing="-0.1">Gemini API  ·  LegalBERT</text>
+  <text x="312.6" y="322" font-family="'Helvetica Neue', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="400" fill="#c2c7d8" letter-spacing="-0.1">Prompt Eng.  ·  Evals</text>
+  <line x1="621.2" y1="10" x2="891.2" y2="10" stroke="#232836" stroke-width="1"/>
+  <rect x="621.2" y="9" width="32" height="2" fill="#5c76ff"/>
+  <text x="621.2" y="46" font-family="'Helvetica Neue', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="23.5" font-weight="400" fill="#f0f1fa" letter-spacing="-0.6">Agentic AI</text>
+  <text x="621.2" y="68" font-family="'IBM Plex Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="9.8" font-weight="500" fill="#5c6377" letter-spacing="1.0">ORCHESTRATION &amp; OPS</text>
+  <text x="621.2" y="112" font-family="'Helvetica Neue', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="500" fill="#f0f1fa" letter-spacing="-0.1">LangGraph  ·  Agno</text>
+  <text x="621.2" y="142" font-family="'Helvetica Neue', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="500" fill="#f0f1fa" letter-spacing="-0.1">MCP  ·  Claude Code</text>
+  <text x="621.2" y="172" font-family="'Helvetica Neue', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="400" fill="#c2c7d8" letter-spacing="-0.1">n8n Automation</text>
+  <text x="621.2" y="202" font-family="'Helvetica Neue', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="400" fill="#c2c7d8" letter-spacing="-0.1">Tool Calling  ·  Skills</text>
+  <text x="621.2" y="232" font-family="'Helvetica Neue', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="400" fill="#c2c7d8" letter-spacing="-0.1">Multi-Agent Systems</text>
+  <text x="621.2" y="262" font-family="'Helvetica Neue', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="400" fill="#c2c7d8" letter-spacing="-0.1">Human-in-the-Loop</text>
+  <text x="621.2" y="292" font-family="'Helvetica Neue', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="400" fill="#c2c7d8" letter-spacing="-0.1">Brevo API  ·  HubSpot</text>
+  <text x="621.2" y="322" font-family="'Helvetica Neue', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="400" fill="#c2c7d8" letter-spacing="-0.1">Postgres Queues</text>
+  <line x1="929.8" y1="10" x2="1199.8" y2="10" stroke="#232836" stroke-width="1"/>
+  <rect x="929.8" y="9" width="32" height="2" fill="#5c76ff"/>
+  <text x="929.8" y="46" font-family="'Helvetica Neue', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="23.5" font-weight="400" fill="#f0f1fa" letter-spacing="-0.6">Full-Stack &amp; Cloud</text>
+  <text x="929.8" y="68" font-family="'IBM Plex Mono', 'SFMono-Regular', ui-monospace, Consolas, monospace" font-size="9.8" font-weight="500" fill="#5c6377" letter-spacing="1.0">WEB, MOBILE &amp; INFRA</text>
+  <text x="929.8" y="112" font-family="'Helvetica Neue', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="500" fill="#f0f1fa" letter-spacing="-0.1">Python  ·  TypeScript</text>
+  <text x="929.8" y="142" font-family="'Helvetica Neue', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="500" fill="#f0f1fa" letter-spacing="-0.1">React  ·  Next.js  ·  JS</text>
+  <text x="929.8" y="172" font-family="'Helvetica Neue', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="400" fill="#c2c7d8" letter-spacing="-0.1">FastAPI  ·  Django  ·  Node</text>
+  <text x="929.8" y="202" font-family="'Helvetica Neue', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="400" fill="#c2c7d8" letter-spacing="-0.1">React Native  ·  SQL</text>
+  <text x="929.8" y="232" font-family="'Helvetica Neue', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="400" fill="#c2c7d8" letter-spacing="-0.1">Three.js  ·  GSAP  ·  Figma</text>
+  <text x="929.8" y="262" font-family="'Helvetica Neue', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="400" fill="#c2c7d8" letter-spacing="-0.1">PostgreSQL  ·  Supabase</text>
+  <text x="929.8" y="292" font-family="'Helvetica Neue', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="400" fill="#c2c7d8" letter-spacing="-0.1">MongoDB  ·  Prisma</text>
+  <text x="929.8" y="322" font-family="'Helvetica Neue', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="400" fill="#c2c7d8" letter-spacing="-0.1">Docker  ·  K8s  ·  AWS</text>
+  <text x="929.8" y="352" font-family="'Helvetica Neue', 'Inter', 'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="400" fill="#c2c7d8" letter-spacing="-0.1">Streamlit  ·  Git  ·  Postman</text>
+</svg>

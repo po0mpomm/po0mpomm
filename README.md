@@ -120,7 +120,7 @@
 
 <br/><br/>
 
-<!-- CAPABILITIES — 2x2 Lusion checkerboard Bento with architectural schematics & pill matrices -->
+<!-- CAPABILITIES — calm open editorial 4-column Swiss typography -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/skills-header.svg" />
@@ -131,15 +131,15 @@
 
 <br/>
 
-<p align="center">
-  <a href="https://github.com/po0mpomm/Disease-Prediction-model"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/cap-ml.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/light/cap-ml.svg" /><img alt="AI / ML &amp; Data Science — PyTorch, TensorFlow, Transformers, Generative AI, RAG, NLP, Deep Learning, Supervised Learning, Feature Engineering, Data Analysis, Scikit-learn, Pandas, NumPy" src="./assets/dark/cap-ml.svg" width="49%" /></picture></a>
-  <a href="https://baby-bloom-seven.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/cap-llm.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/light/cap-llm.svg" /><img alt="LLMs &amp; Retrieval — LangChain, FAISS, DuckDB, Cohere Rerank v3, all-MiniLM-L6-v2, BM25 + RRF, LLMs, Vector DB, LLaMA 3.1, Groq, Gemini API, LegalBERT, Prompt Engineering, Eval Harnesses" src="./assets/dark/cap-llm.svg" width="49%" /></picture></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/po0mpomm/Lodestar-multi-agent-AI-system"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/cap-agent.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/light/cap-agent.svg" /><img alt="Agentic AI &amp; Automation — LangGraph, Agno AgentOS, MCP, Claude Code, n8n, Tool Calling, Multi-Agent Orchestration, HITL Flows, Skills, AI Workflow Automation, Brevo API, HubSpot CRM, Postgres Queues" src="./assets/dark/cap-agent.svg" width="49%" /></picture></a>
-  <a href="https://lilens.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/cap-stack.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/light/cap-stack.svg" /><img alt="Full-Stack &amp; Cloud — Python, TypeScript, React.js, Next.js, FastAPI, Docker, Kubernetes, Figma, Node.js, Supabase, AWS, JavaScript, SQL, Django, PostgreSQL, MongoDB, Prisma, React Native, WatermelonDB, Three.js, GSAP, Streamlit, Git, Postman" src="./assets/dark/cap-stack.svg" width="49%" /></picture></a>
-</p>
+<div align="center">
+  <a href="https://portfolio-one-sigma-usqf944nac.vercel.app/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/cap-grid.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/light/cap-grid.svg" />
+      <img alt="Capabilities — AI/ML &amp; Data (PyTorch, TensorFlow, Transformers, Generative AI, RAG, NLP, Deep Learning, Supervised Learning, Feature Engineering, Scikit-learn, Pandas, NumPy); LLMs &amp; Retrieval (LangChain, Vector DB, FAISS, DuckDB, BM25 + RRF, Cohere Rerank v3.0, all-MiniLM-L6-v2, LLaMA 3.1, Groq, Gemini API, LegalBERT, Prompt Eng., Evals); Agentic AI (LangGraph, Agno, MCP, Claude Code, n8n, Tool Calling, Skills, Multi-Agent, HITL, Brevo API, HubSpot, Postgres Queues); Full-Stack &amp; Cloud (Python, TypeScript, JS, React, Next.js, SQL, FastAPI, Django, Node, React Native, Three.js, GSAP, Figma, PostgreSQL, Supabase, MongoDB, Prisma, Docker, K8s, AWS, Streamlit, Git, Postman)" src="./assets/dark/cap-grid.svg" width="100%" />
+    </picture>
+  </a>
+</div>
 
 <br/>
 
