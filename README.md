@@ -14,7 +14,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/hero-title.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/light/hero-title.svg" />
-    <img alt="Systems with brains. Interfaces with taste." src="./assets/dark/hero-title.svg" width="100%" />
+    <img alt="I design and engineer AI systems that are built to run in production." src="./assets/dark/hero-title.svg" width="100%" />
   </picture>
 </div>
 
